@@ -8,56 +8,56 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-11-29T05:12:08+08:00",
+    "last_scan_at": "2026-11-29T10:03:17+08:00",
     "last_candidates": 0,
     "last_okx_discovery_count": 3,
     "last_okx_discovery_symbols": [
       "UPUSDT",
       "NESUSDT",
-      "PARTIUSDT"
+      "NIGHTUSDT"
     ],
     "alt_watchlist": [
       {
         "symbol": "UPUSDT",
         "actual_symbol": "UPUSDT",
         "side": "long",
-        "side_score": 6,
-        "change_pct": 10.075187969924801,
-        "volume_ccy": 27678030.0,
-        "trend_score": 6
+        "side_score": 5,
+        "change_pct": 11.746835443037973,
+        "volume_ccy": 25259930.0,
+        "trend_score": 5
       },
       {
         "symbol": "NESUSDT",
         "actual_symbol": "NESUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 18.209876543209877,
-        "volume_ccy": 48173770.0,
-        "trend_score": 5
+        "side_score": 3,
+        "change_pct": 20.499440924338426,
+        "volume_ccy": 60148380.0,
+        "trend_score": 3
       },
       {
-        "symbol": "PARTIUSDT",
-        "actual_symbol": "PARTIUSDT",
+        "symbol": "NIGHTUSDT",
+        "actual_symbol": "NIGHTUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 22.737686139748003,
-        "volume_ccy": 237098530.0,
+        "change_pct": 9.780674570645981,
+        "volume_ccy": 409351100.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-11-29T05:12:08+08:00",
+    "alt_watchlist_at": "2026-11-29T10:03:17+08:00",
     "alt_watchlist_count": 3,
     "alt_watchlist_symbols": [
       "UPUSDT",
       "NESUSDT",
-      "PARTIUSDT"
+      "NIGHTUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
       "UPUSDT",
       "NESUSDT",
-      "PARTIUSDT"
+      "NIGHTUSDT"
     ]
   },
   "signals": {
