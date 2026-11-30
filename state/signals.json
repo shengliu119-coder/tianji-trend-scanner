@@ -8,92 +8,116 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-11-30T02:53:15+08:00",
+    "last_scan_at": "2026-11-30T09:03:20+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 6,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "UPUSDT",
+      "CSOPSKHYNIX2LUSDT",
+      "MMTUSDT",
+      "YBUSDT",
       "CASHCATUSDT",
+      "LIGHTUSDT",
+      "UPUSDT",
       "LITUSDT",
-      "CTUSDT",
-      "AEONUSDT",
-      "LIGHTUSDT"
+      "CTUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "UPUSDT",
-        "actual_symbol": "UPUSDT",
+        "symbol": "CSOPSKHYNIX2LUSDT",
+        "actual_symbol": "CSOPSKHYNIX2LUSDT",
         "side": "long",
         "side_score": 7,
-        "change_pct": 10.17495395948435,
-        "volume_ccy": 33104580.0,
+        "change_pct": 13.978494623655912,
+        "volume_ccy": 608585.0,
         "trend_score": 7
+      },
+      {
+        "symbol": "MMTUSDT",
+        "actual_symbol": "MMTUSDT",
+        "side": "short",
+        "side_score": 6,
+        "change_pct": 8.70607028753993,
+        "volume_ccy": 383637380.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "YBUSDT",
+        "actual_symbol": "YBUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 13.29049712546501,
+        "volume_ccy": 26867823.0,
+        "trend_score": 5
       },
       {
         "symbol": "CASHCATUSDT",
         "actual_symbol": "CASHCATUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 16.587112171837703,
-        "volume_ccy": 214117570.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "LITUSDT",
-        "actual_symbol": "LITUSDT",
-        "side": "long",
         "side_score": 4,
-        "change_pct": 12.195406319225821,
-        "volume_ccy": 11432539.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "CTUSDT",
-        "actual_symbol": "CTUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 11.052028795811525,
-        "volume_ccy": 25122450.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "AEONUSDT",
-        "actual_symbol": "AEONUSDT",
-        "side": "short",
-        "side_score": 4,
-        "change_pct": 8.230719377835388,
-        "volume_ccy": 321149620.0,
+        "change_pct": 17.858812529219264,
+        "volume_ccy": 263459960.0,
         "trend_score": 4
       },
       {
         "symbol": "LIGHTUSDT",
         "actual_symbol": "LIGHTUSDT",
         "side": "long",
+        "side_score": 4,
+        "change_pct": 16.424340333871836,
+        "volume_ccy": 2800082.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "UPUSDT",
+        "actual_symbol": "UPUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 7.713125845737484,
+        "volume_ccy": 33208980.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "LITUSDT",
+        "actual_symbol": "LITUSDT",
+        "side": "long",
         "side_score": 3,
-        "change_pct": 12.108337758895388,
-        "volume_ccy": 2299630.0,
+        "change_pct": 12.355136515419359,
+        "volume_ccy": 13238091.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "CTUSDT",
+        "actual_symbol": "CTUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 7.211231652839816,
+        "volume_ccy": 26011700.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-11-30T02:53:15+08:00",
-    "alt_watchlist_count": 6,
+    "alt_watchlist_at": "2026-11-30T09:03:20+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "UPUSDT",
+      "CSOPSKHYNIX2LUSDT",
+      "MMTUSDT",
+      "YBUSDT",
       "CASHCATUSDT",
+      "LIGHTUSDT",
+      "UPUSDT",
       "LITUSDT",
-      "CTUSDT",
-      "AEONUSDT",
-      "LIGHTUSDT"
+      "CTUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "UPUSDT",
+      "CSOPSKHYNIX2LUSDT",
+      "MMTUSDT",
+      "YBUSDT",
       "CASHCATUSDT",
+      "LIGHTUSDT",
+      "UPUSDT",
       "LITUSDT",
-      "CTUSDT",
-      "AEONUSDT",
-      "LIGHTUSDT"
+      "CTUSDT"
     ]
   },
   "signals": {
