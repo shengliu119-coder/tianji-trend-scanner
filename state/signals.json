@@ -2,62 +2,86 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "强",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-01T06:51:53+08:00",
+    "last_scan_at": "2026-12-01T19:26:37+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 3,
+    "last_okx_discovery_count": 5,
     "last_okx_discovery_symbols": [
-      "ZECUSDT",
-      "SPACEUSDT",
-      "APRUSDT"
+      "PROSUSDT",
+      "SKYUSDT",
+      "GRVTUSDT",
+      "BASEDUSDT",
+      "CHIPUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "ZECUSDT",
-        "actual_symbol": "ZECUSDT",
+        "symbol": "PROSUSDT",
+        "actual_symbol": "PROSUSDT",
         "side": "long",
+        "side_score": 7,
+        "change_pct": 12.958559782608702,
+        "volume_ccy": 3999239.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "SKYUSDT",
+        "actual_symbol": "SKYUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 9.94934143870315,
+        "volume_ccy": 114538700.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "GRVTUSDT",
+        "actual_symbol": "GRVTUSDT",
+        "side": "short",
         "side_score": 4,
-        "change_pct": 13.446964439385948,
-        "volume_ccy": 2014909.62,
+        "change_pct": 18.742791234140714,
+        "volume_ccy": 105165900.0,
         "trend_score": 4
       },
       {
-        "symbol": "SPACEUSDT",
-        "actual_symbol": "SPACEUSDT",
+        "symbol": "BASEDUSDT",
+        "actual_symbol": "BASEDUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 14.851858841290817,
-        "volume_ccy": 1764387600.0,
+        "change_pct": 10.787025396027161,
+        "volume_ccy": 73739720.0,
         "trend_score": 3
       },
       {
-        "symbol": "APRUSDT",
-        "actual_symbol": "APRUSDT",
+        "symbol": "CHIPUSDT",
+        "actual_symbol": "CHIPUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 13.715146948003005,
-        "volume_ccy": 188332400.0,
+        "change_pct": 10.737527114967463,
+        "volume_ccy": 85392300.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-01T06:51:53+08:00",
-    "alt_watchlist_count": 3,
+    "alt_watchlist_at": "2026-12-01T19:26:37+08:00",
+    "alt_watchlist_count": 5,
     "alt_watchlist_symbols": [
-      "ZECUSDT",
-      "SPACEUSDT",
-      "APRUSDT"
+      "PROSUSDT",
+      "SKYUSDT",
+      "GRVTUSDT",
+      "BASEDUSDT",
+      "CHIPUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "ZECUSDT",
-      "SPACEUSDT",
-      "APRUSDT"
+      "PROSUSDT",
+      "SKYUSDT",
+      "GRVTUSDT",
+      "BASEDUSDT",
+      "CHIPUSDT"
     ]
   },
   "signals": {
