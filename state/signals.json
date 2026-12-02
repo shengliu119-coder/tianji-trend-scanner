@@ -2,86 +2,122 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "强",
+    "last_market_state": "弱",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-01T19:26:37+08:00",
+    "last_scan_at": "2026-12-02T17:18:58+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 5,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "PROSUSDT",
-      "SKYUSDT",
-      "GRVTUSDT",
-      "BASEDUSDT",
-      "CHIPUSDT"
+      "BILLUSDT",
+      "CAPUSDT",
+      "INITUSDT",
+      "ETHFIUSDT",
+      "BARDUSDT",
+      "UPUSDT",
+      "CTUSDT",
+      "RESOLVUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "PROSUSDT",
-        "actual_symbol": "PROSUSDT",
+        "symbol": "BILLUSDT",
+        "actual_symbol": "BILLUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 12.958559782608702,
-        "volume_ccy": 3999239.0,
-        "trend_score": 7
+        "side_score": 5,
+        "change_pct": 8.58164481525626,
+        "volume_ccy": 608277900.0,
+        "trend_score": 5
       },
       {
-        "symbol": "SKYUSDT",
-        "actual_symbol": "SKYUSDT",
+        "symbol": "CAPUSDT",
+        "actual_symbol": "CAPUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 9.94934143870315,
-        "volume_ccy": 114538700.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "GRVTUSDT",
-        "actual_symbol": "GRVTUSDT",
-        "side": "short",
         "side_score": 4,
-        "change_pct": 18.742791234140714,
-        "volume_ccy": 105165900.0,
+        "change_pct": 5.85524837042031,
+        "volume_ccy": 77790600.0,
         "trend_score": 4
       },
       {
-        "symbol": "BASEDUSDT",
-        "actual_symbol": "BASEDUSDT",
+        "symbol": "INITUSDT",
+        "actual_symbol": "INITUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 4.827513672696673,
+        "volume_ccy": 43271780.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "ETHFIUSDT",
+        "actual_symbol": "ETHFIUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 4.695885509839003,
+        "volume_ccy": 10913629.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "BARDUSDT",
+        "actual_symbol": "BARDUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 10.787025396027161,
-        "volume_ccy": 73739720.0,
+        "change_pct": 14.878014384430974,
+        "volume_ccy": 253838937.0,
         "trend_score": 3
       },
       {
-        "symbol": "CHIPUSDT",
-        "actual_symbol": "CHIPUSDT",
+        "symbol": "UPUSDT",
+        "actual_symbol": "UPUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 10.737527114967463,
-        "volume_ccy": 85392300.0,
+        "change_pct": 12.783696155627597,
+        "volume_ccy": 22247500.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "CTUSDT",
+        "actual_symbol": "CTUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 12.533252261153763,
+        "volume_ccy": 63442270.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "RESOLVUSDT",
+        "actual_symbol": "RESOLVUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 11.794500723588998,
+        "volume_ccy": 424443480.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-01T19:26:37+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2026-12-02T17:18:58+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "PROSUSDT",
-      "SKYUSDT",
-      "GRVTUSDT",
-      "BASEDUSDT",
-      "CHIPUSDT"
+      "BILLUSDT",
+      "CAPUSDT",
+      "INITUSDT",
+      "ETHFIUSDT",
+      "BARDUSDT",
+      "UPUSDT",
+      "CTUSDT",
+      "RESOLVUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "PROSUSDT",
-      "SKYUSDT",
-      "GRVTUSDT",
-      "BASEDUSDT",
-      "CHIPUSDT"
+      "BILLUSDT",
+      "CAPUSDT",
+      "INITUSDT",
+      "ETHFIUSDT",
+      "BARDUSDT",
+      "UPUSDT",
+      "CTUSDT",
+      "RESOLVUSDT"
     ]
   },
   "signals": {
