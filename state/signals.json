@@ -2,122 +2,62 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "弱",
+    "last_market_state": "急跌",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-02T17:18:58+08:00",
+    "last_scan_at": "2026-12-03T19:38:57+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 3,
     "last_okx_discovery_symbols": [
-      "BILLUSDT",
-      "CAPUSDT",
-      "INITUSDT",
-      "ETHFIUSDT",
-      "BARDUSDT",
-      "UPUSDT",
-      "CTUSDT",
-      "RESOLVUSDT"
+      "ALGOUSDT",
+      "RIVERUSDT",
+      "ATUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "BILLUSDT",
-        "actual_symbol": "BILLUSDT",
+        "symbol": "ALGOUSDT",
+        "actual_symbol": "ALGOUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 8.58164481525626,
-        "volume_ccy": 608277900.0,
+        "change_pct": 20.799500312304808,
+        "volume_ccy": 240030140.0,
         "trend_score": 5
       },
       {
-        "symbol": "CAPUSDT",
-        "actual_symbol": "CAPUSDT",
+        "symbol": "RIVERUSDT",
+        "actual_symbol": "RIVERUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 5.85524837042031,
-        "volume_ccy": 77790600.0,
+        "change_pct": 43.163694359866625,
+        "volume_ccy": 349563672.6,
         "trend_score": 4
       },
       {
-        "symbol": "INITUSDT",
-        "actual_symbol": "INITUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 4.827513672696673,
-        "volume_ccy": 43271780.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "ETHFIUSDT",
-        "actual_symbol": "ETHFIUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 4.695885509839003,
-        "volume_ccy": 10913629.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "BARDUSDT",
-        "actual_symbol": "BARDUSDT",
-        "side": "long",
+        "symbol": "ATUSDT",
+        "actual_symbol": "ATUSDT",
+        "side": "short",
         "side_score": 3,
-        "change_pct": 14.878014384430974,
-        "volume_ccy": 253838937.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "UPUSDT",
-        "actual_symbol": "UPUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 12.783696155627597,
-        "volume_ccy": 22247500.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "CTUSDT",
-        "actual_symbol": "CTUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 12.533252261153763,
-        "volume_ccy": 63442270.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "RESOLVUSDT",
-        "actual_symbol": "RESOLVUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 11.794500723588998,
-        "volume_ccy": 424443480.0,
+        "change_pct": 5.936520376175544,
+        "volume_ccy": 24211590.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-02T17:18:58+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-03T19:38:57+08:00",
+    "alt_watchlist_count": 3,
     "alt_watchlist_symbols": [
-      "BILLUSDT",
-      "CAPUSDT",
-      "INITUSDT",
-      "ETHFIUSDT",
-      "BARDUSDT",
-      "UPUSDT",
-      "CTUSDT",
-      "RESOLVUSDT"
+      "ALGOUSDT",
+      "RIVERUSDT",
+      "ATUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "BILLUSDT",
-      "CAPUSDT",
-      "INITUSDT",
-      "ETHFIUSDT",
-      "BARDUSDT",
-      "UPUSDT",
-      "CTUSDT",
-      "RESOLVUSDT"
+      "ALGOUSDT",
+      "RIVERUSDT",
+      "ATUSDT"
     ]
   },
   "signals": {
