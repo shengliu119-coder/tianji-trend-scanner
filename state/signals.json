@@ -2,62 +2,74 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "急跌",
+    "last_market_state": "震荡",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-03T19:38:57+08:00",
+    "last_scan_at": "2026-12-04T15:28:41+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 3,
+    "last_okx_discovery_count": 4,
     "last_okx_discovery_symbols": [
-      "ALGOUSDT",
-      "RIVERUSDT",
-      "ATUSDT"
+      "INITUSDT",
+      "OUSDT",
+      "BIGTIMEUSDT",
+      "JUPUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "ALGOUSDT",
-        "actual_symbol": "ALGOUSDT",
+        "symbol": "INITUSDT",
+        "actual_symbol": "INITUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 20.799500312304808,
-        "volume_ccy": 240030140.0,
+        "change_pct": 16.01343784994402,
+        "volume_ccy": 80934980.0,
         "trend_score": 5
       },
       {
-        "symbol": "RIVERUSDT",
-        "actual_symbol": "RIVERUSDT",
+        "symbol": "OUSDT",
+        "actual_symbol": "OUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 43.163694359866625,
-        "volume_ccy": 349563672.6,
-        "trend_score": 4
+        "side_score": 5,
+        "change_pct": 16.002936318590557,
+        "volume_ccy": 13947130.0,
+        "trend_score": 5
       },
       {
-        "symbol": "ATUSDT",
-        "actual_symbol": "ATUSDT",
+        "symbol": "BIGTIMEUSDT",
+        "actual_symbol": "BIGTIMEUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 13.234285714285704,
+        "volume_ccy": 1606985150.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "JUPUSDT",
+        "actual_symbol": "JUPUSDT",
         "side": "short",
         "side_score": 3,
-        "change_pct": 5.936520376175544,
-        "volume_ccy": 24211590.0,
+        "change_pct": 6.049495875343716,
+        "volume_ccy": 53023380.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-03T19:38:57+08:00",
-    "alt_watchlist_count": 3,
+    "alt_watchlist_at": "2026-12-04T15:28:41+08:00",
+    "alt_watchlist_count": 4,
     "alt_watchlist_symbols": [
-      "ALGOUSDT",
-      "RIVERUSDT",
-      "ATUSDT"
+      "INITUSDT",
+      "OUSDT",
+      "BIGTIMEUSDT",
+      "JUPUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "ALGOUSDT",
-      "RIVERUSDT",
-      "ATUSDT"
+      "INITUSDT",
+      "OUSDT",
+      "BIGTIMEUSDT",
+      "JUPUSDT"
     ]
   },
   "signals": {
