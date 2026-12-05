@@ -8,56 +8,116 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-05T07:14:51+08:00",
+    "last_scan_at": "2026-12-05T12:22:19+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 3,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
+      "STRKUSDT",
       "ACTUSDT",
-      "BIGTIMEUSDT",
-      "ANTHROPICUSDT"
+      "OUSDT",
+      "ALGOUSDT",
+      "SNXXUSDT",
+      "SOXSUSDT",
+      "SNDKUSDT",
+      "UVXYUSDT"
     ],
     "alt_watchlist": [
       {
+        "symbol": "STRKUSDT",
+        "actual_symbol": "STRKUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 10.907451923076927,
+        "volume_ccy": 5643262577.0,
+        "trend_score": 7
+      },
+      {
         "symbol": "ACTUSDT",
         "actual_symbol": "ACTUSDT",
-        "side": "short",
+        "side": "long",
         "side_score": 6,
-        "change_pct": 5.471496255540269,
-        "volume_ccy": 2166687721.0,
+        "change_pct": 29.040635502597006,
+        "volume_ccy": 2626853992.0,
         "trend_score": 6
       },
       {
-        "symbol": "BIGTIMEUSDT",
-        "actual_symbol": "BIGTIMEUSDT",
+        "symbol": "OUSDT",
+        "actual_symbol": "OUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 28.847130523108177,
+        "volume_ccy": 31057100.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "ALGOUSDT",
+        "actual_symbol": "ALGOUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 8.187073042564377,
+        "volume_ccy": 557042290.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "SNXXUSDT",
+        "actual_symbol": "SNXXUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 9.176954732510282,
+        "volume_ccy": 51713696.4,
+        "trend_score": 4
+      },
+      {
+        "symbol": "SOXSUSDT",
+        "actual_symbol": "SOXSUSDT",
         "side": "short",
         "side_score": 3,
-        "change_pct": 7.745222929936318,
-        "volume_ccy": 4655547720.0,
+        "change_pct": 6.792106470858195,
+        "volume_ccy": 4278652.2,
         "trend_score": 3
       },
       {
-        "symbol": "ANTHROPICUSDT",
-        "actual_symbol": "ANTHROPICUSDT",
-        "side": "long",
+        "symbol": "SNDKUSDT",
+        "actual_symbol": "SNDKUSDT",
+        "side": "short",
         "side_score": 3,
-        "change_pct": 4.445550302728717,
-        "volume_ccy": 5524606.084,
+        "change_pct": 4.409044193216862,
+        "volume_ccy": 11836868.869,
+        "trend_score": 3
+      },
+      {
+        "symbol": "UVXYUSDT",
+        "actual_symbol": "UVXYUSDT",
+        "side": "short",
+        "side_score": 3,
+        "change_pct": 4.331550802139049,
+        "volume_ccy": 319482.6,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-05T07:14:51+08:00",
-    "alt_watchlist_count": 3,
+    "alt_watchlist_at": "2026-12-05T12:22:19+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
+      "STRKUSDT",
       "ACTUSDT",
-      "BIGTIMEUSDT",
-      "ANTHROPICUSDT"
+      "OUSDT",
+      "ALGOUSDT",
+      "SNXXUSDT",
+      "SOXSUSDT",
+      "SNDKUSDT",
+      "UVXYUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
+      "STRKUSDT",
       "ACTUSDT",
-      "BIGTIMEUSDT",
-      "ANTHROPICUSDT"
+      "OUSDT",
+      "ALGOUSDT",
+      "SNXXUSDT",
+      "SOXSUSDT",
+      "SNDKUSDT",
+      "UVXYUSDT"
     ]
   },
   "signals": {
