@@ -8,44 +8,27 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-06T05:35:26+08:00",
+    "last_scan_at": "2026-12-06T10:40:08+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 7,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "OUSDT",
       "ACTUSDT",
-      "MEMEUSDT",
       "VVVUSDT",
-      "CTUSDT",
-      "SNXXUSDT",
-      "ALGOUSDT"
+      "NESUSDT",
+      "OLUSDT",
+      "PIEVERSEUSDT",
+      "PONSUSDT",
+      "OUSDT",
+      "USELESSUSDT"
     ],
     "alt_watchlist": [
-      {
-        "symbol": "OUSDT",
-        "actual_symbol": "OUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 53.82897255902998,
-        "volume_ccy": 73156360.0,
-        "trend_score": 5
-      },
       {
         "symbol": "ACTUSDT",
         "actual_symbol": "ACTUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 16.252766166707648,
-        "volume_ccy": 1952390681.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "MEMEUSDT",
-        "actual_symbol": "MEMEUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 11.369788846778572,
-        "volume_ccy": 163565026200.0,
+        "change_pct": 21.188143682491827,
+        "volume_ccy": 1404654224.0,
         "trend_score": 5
       },
       {
@@ -53,59 +36,88 @@
         "actual_symbol": "VVVUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 6.307589583797024,
-        "volume_ccy": 1031986.2,
+        "change_pct": 15.321609250782945,
+        "volume_ccy": 843373.3,
         "trend_score": 5
       },
       {
-        "symbol": "CTUSDT",
-        "actual_symbol": "CTUSDT",
-        "side": "long",
+        "symbol": "NESUSDT",
+        "actual_symbol": "NESUSDT",
+        "side": "short",
         "side_score": 5,
-        "change_pct": 5.892141290371393,
-        "volume_ccy": 55931030.0,
+        "change_pct": 14.759192128430865,
+        "volume_ccy": 15352320.0,
         "trend_score": 5
       },
       {
-        "symbol": "SNXXUSDT",
-        "actual_symbol": "SNXXUSDT",
-        "side": "long",
+        "symbol": "OLUSDT",
+        "actual_symbol": "OLUSDT",
+        "side": "short",
         "side_score": 4,
-        "change_pct": 5.361829771278599,
-        "volume_ccy": 11652565.0,
+        "change_pct": 27.435697583787988,
+        "volume_ccy": 999169500.0,
         "trend_score": 4
       },
       {
-        "symbol": "ALGOUSDT",
-        "actual_symbol": "ALGOUSDT",
+        "symbol": "PIEVERSEUSDT",
+        "actual_symbol": "PIEVERSEUSDT",
         "side": "long",
-        "side_score": 3,
-        "change_pct": 39.902830587241226,
-        "volume_ccy": 675188370.0,
-        "trend_score": 3
+        "side_score": 4,
+        "change_pct": 15.800801543713828,
+        "volume_ccy": 11359077.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "PONSUSDT",
+        "actual_symbol": "PONSUSDT",
+        "side": "short",
+        "side_score": 4,
+        "change_pct": 15.707225858154123,
+        "volume_ccy": 160593680.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "OUSDT",
+        "actual_symbol": "OUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 14.580505023079002,
+        "volume_ccy": 68248660.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "USELESSUSDT",
+        "actual_symbol": "USELESSUSDT",
+        "side": "short",
+        "side_score": 4,
+        "change_pct": 13.828172434729824,
+        "volume_ccy": 123057800.0,
+        "trend_score": 4
       }
     ],
-    "alt_watchlist_at": "2026-12-06T05:35:26+08:00",
-    "alt_watchlist_count": 7,
+    "alt_watchlist_at": "2026-12-06T10:40:08+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "OUSDT",
       "ACTUSDT",
-      "MEMEUSDT",
       "VVVUSDT",
-      "CTUSDT",
-      "SNXXUSDT",
-      "ALGOUSDT"
+      "NESUSDT",
+      "OLUSDT",
+      "PIEVERSEUSDT",
+      "PONSUSDT",
+      "OUSDT",
+      "USELESSUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "OUSDT",
       "ACTUSDT",
-      "MEMEUSDT",
       "VVVUSDT",
-      "CTUSDT",
-      "SNXXUSDT",
-      "ALGOUSDT"
+      "NESUSDT",
+      "OLUSDT",
+      "PIEVERSEUSDT",
+      "PONSUSDT",
+      "OUSDT",
+      "USELESSUSDT"
     ]
   },
   "signals": {
