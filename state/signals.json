@@ -8,63 +8,42 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-06T10:40:08+08:00",
+    "last_scan_at": "2026-12-06T18:57:54+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 5,
     "last_okx_discovery_symbols": [
-      "ACTUSDT",
-      "VVVUSDT",
-      "NESUSDT",
-      "OLUSDT",
-      "PIEVERSEUSDT",
+      "ESPUSDT",
+      "LIGHTUSDT",
+      "JELLYJELLYUSDT",
       "PONSUSDT",
-      "OUSDT",
-      "USELESSUSDT"
+      "XDPUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "ACTUSDT",
-        "actual_symbol": "ACTUSDT",
+        "symbol": "ESPUSDT",
+        "actual_symbol": "ESPUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 21.188143682491827,
-        "volume_ccy": 1404654224.0,
-        "trend_score": 5
+        "side_score": 7,
+        "change_pct": 14.112050739957729,
+        "volume_ccy": 23651100.0,
+        "trend_score": 7
       },
       {
-        "symbol": "VVVUSDT",
-        "actual_symbol": "VVVUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 15.321609250782945,
-        "volume_ccy": 843373.3,
-        "trend_score": 5
-      },
-      {
-        "symbol": "NESUSDT",
-        "actual_symbol": "NESUSDT",
+        "symbol": "LIGHTUSDT",
+        "actual_symbol": "LIGHTUSDT",
         "side": "short",
-        "side_score": 5,
-        "change_pct": 14.759192128430865,
-        "volume_ccy": 15352320.0,
-        "trend_score": 5
+        "side_score": 6,
+        "change_pct": 12.735088662009671,
+        "volume_ccy": 5303329.0,
+        "trend_score": 6
       },
       {
-        "symbol": "OLUSDT",
-        "actual_symbol": "OLUSDT",
-        "side": "short",
-        "side_score": 4,
-        "change_pct": 27.435697583787988,
-        "volume_ccy": 999169500.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "PIEVERSEUSDT",
-        "actual_symbol": "PIEVERSEUSDT",
+        "symbol": "JELLYJELLYUSDT",
+        "actual_symbol": "JELLYJELLYUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 15.800801543713828,
-        "volume_ccy": 11359077.0,
+        "change_pct": 29.581576386636392,
+        "volume_ccy": 207921700.0,
         "trend_score": 4
       },
       {
@@ -72,52 +51,37 @@
         "actual_symbol": "PONSUSDT",
         "side": "short",
         "side_score": 4,
-        "change_pct": 15.707225858154123,
-        "volume_ccy": 160593680.0,
+        "change_pct": 16.724956282787907,
+        "volume_ccy": 142201040.0,
         "trend_score": 4
       },
       {
-        "symbol": "OUSDT",
-        "actual_symbol": "OUSDT",
+        "symbol": "XDPUSDT",
+        "actual_symbol": "XDPUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 14.580505023079002,
-        "volume_ccy": 68248660.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "USELESSUSDT",
-        "actual_symbol": "USELESSUSDT",
-        "side": "short",
-        "side_score": 4,
-        "change_pct": 13.828172434729824,
-        "volume_ccy": 123057800.0,
-        "trend_score": 4
+        "side_score": 3,
+        "change_pct": 19.78304835447692,
+        "volume_ccy": 149931200.0,
+        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-06T10:40:08+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-06T18:57:54+08:00",
+    "alt_watchlist_count": 5,
     "alt_watchlist_symbols": [
-      "ACTUSDT",
-      "VVVUSDT",
-      "NESUSDT",
-      "OLUSDT",
-      "PIEVERSEUSDT",
+      "ESPUSDT",
+      "LIGHTUSDT",
+      "JELLYJELLYUSDT",
       "PONSUSDT",
-      "OUSDT",
-      "USELESSUSDT"
+      "XDPUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "ACTUSDT",
-      "VVVUSDT",
-      "NESUSDT",
-      "OLUSDT",
-      "PIEVERSEUSDT",
+      "ESPUSDT",
+      "LIGHTUSDT",
+      "JELLYJELLYUSDT",
       "PONSUSDT",
-      "OUSDT",
-      "USELESSUSDT"
+      "XDPUSDT"
     ]
   },
   "signals": {
