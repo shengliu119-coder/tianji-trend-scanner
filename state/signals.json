@@ -8,80 +8,116 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-07T03:03:28+08:00",
+    "last_scan_at": "2026-12-07T08:59:45+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 5,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
+      "AKEUSDT",
+      "OLUSDT",
+      "MSTUUSDT",
+      "RAVEUSDT",
       "LABUSDT",
-      "TRIAUSDT",
-      "POPCATUSDT",
-      "IRYSUSDT",
-      "MSTUUSDT"
+      "PIPPINUSDT",
+      "HUSDT",
+      "BCHUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "LABUSDT",
-        "actual_symbol": "LABUSDT",
+        "symbol": "AKEUSDT",
+        "actual_symbol": "AKEUSDT",
         "side": "short",
         "side_score": 6,
-        "change_pct": 15.82162492364082,
-        "volume_ccy": 220009783.0,
+        "change_pct": 14.790607601065108,
+        "volume_ccy": 46826186400.0,
         "trend_score": 6
       },
       {
-        "symbol": "TRIAUSDT",
-        "actual_symbol": "TRIAUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 31.13636363636364,
-        "volume_ccy": 498544400.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "POPCATUSDT",
-        "actual_symbol": "POPCATUSDT",
+        "symbol": "OLUSDT",
+        "actual_symbol": "OLUSDT",
         "side": "short",
-        "side_score": 5,
-        "change_pct": 16.579073100812238,
-        "volume_ccy": 25794010.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "IRYSUSDT",
-        "actual_symbol": "IRYSUSDT",
-        "side": "short",
-        "side_score": 5,
-        "change_pct": 15.830875122910523,
-        "volume_ccy": 192149500.0,
-        "trend_score": 5
+        "side_score": 6,
+        "change_pct": 14.11947245927076,
+        "volume_ccy": 1350652900.0,
+        "trend_score": 6
       },
       {
         "symbol": "MSTUUSDT",
         "actual_symbol": "MSTUUSDT",
         "side": "short",
-        "side_score": 4,
-        "change_pct": 19.120287253141814,
-        "volume_ccy": 796434.1,
-        "trend_score": 4
+        "side_score": 5,
+        "change_pct": 22.769369776372265,
+        "volume_ccy": 786056.4,
+        "trend_score": 5
+      },
+      {
+        "symbol": "RAVEUSDT",
+        "actual_symbol": "RAVEUSDT",
+        "side": "short",
+        "side_score": 5,
+        "change_pct": 21.10625909752547,
+        "volume_ccy": 88164137.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "LABUSDT",
+        "actual_symbol": "LABUSDT",
+        "side": "short",
+        "side_score": 5,
+        "change_pct": 16.941176470588218,
+        "volume_ccy": 231978727.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "PIPPINUSDT",
+        "actual_symbol": "PIPPINUSDT",
+        "side": "short",
+        "side_score": 5,
+        "change_pct": 14.302191464821219,
+        "volume_ccy": 252559140.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "HUSDT",
+        "actual_symbol": "HUSDT",
+        "side": "short",
+        "side_score": 5,
+        "change_pct": 14.235737351991377,
+        "volume_ccy": 764977950.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "BCHUSDT",
+        "actual_symbol": "BCHUSDT",
+        "side": "short",
+        "side_score": 5,
+        "change_pct": 13.508407330436437,
+        "volume_ccy": 398030.8,
+        "trend_score": 5
       }
     ],
-    "alt_watchlist_at": "2026-12-07T03:03:28+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2026-12-07T08:59:45+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
+      "AKEUSDT",
+      "OLUSDT",
+      "MSTUUSDT",
+      "RAVEUSDT",
       "LABUSDT",
-      "TRIAUSDT",
-      "POPCATUSDT",
-      "IRYSUSDT",
-      "MSTUUSDT"
+      "PIPPINUSDT",
+      "HUSDT",
+      "BCHUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
+      "AKEUSDT",
+      "OLUSDT",
+      "MSTUUSDT",
+      "RAVEUSDT",
       "LABUSDT",
-      "TRIAUSDT",
-      "POPCATUSDT",
-      "IRYSUSDT",
-      "MSTUUSDT"
+      "PIPPINUSDT",
+      "HUSDT",
+      "BCHUSDT"
     ]
   },
   "signals": {
