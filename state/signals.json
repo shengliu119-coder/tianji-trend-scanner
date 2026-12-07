@@ -2,122 +2,62 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "弱",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-07T17:19:21+08:00",
+    "last_scan_at": "2026-12-08T06:56:47+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 3,
     "last_okx_discovery_symbols": [
-      "PEPEUSDT",
-      "LABUSDT",
-      "RAVEUSDT",
-      "PIEVERSEUSDT",
-      "ESPUSDT",
-      "SAPIENUSDT",
-      "SPXUSDT",
-      "PONSUSDT"
+      "MSTUUSDT",
+      "AKEUSDT",
+      "GRASSUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "PEPEUSDT",
-        "actual_symbol": "1000PEPEUSDT",
-        "side": "long",
+        "symbol": "MSTUUSDT",
+        "actual_symbol": "MSTUUSDT",
+        "side": "short",
         "side_score": 6,
-        "change_pct": 20.916302927963805,
-        "volume_ccy": 70272325000000.0,
+        "change_pct": 13.905612740337933,
+        "volume_ccy": 938117.4,
         "trend_score": 6
       },
       {
-        "symbol": "LABUSDT",
-        "actual_symbol": "LABUSDT",
+        "symbol": "AKEUSDT",
+        "actual_symbol": "AKEUSDT",
         "side": "short",
         "side_score": 5,
-        "change_pct": 17.53710830126442,
-        "volume_ccy": 474721468.0,
+        "change_pct": 16.369733808425917,
+        "volume_ccy": 26259031300.0,
         "trend_score": 5
       },
       {
-        "symbol": "RAVEUSDT",
-        "actual_symbol": "RAVEUSDT",
+        "symbol": "GRASSUSDT",
+        "actual_symbol": "GRASSUSDT",
         "side": "short",
-        "side_score": 4,
-        "change_pct": 28.32091868404718,
-        "volume_ccy": 106198378.9,
-        "trend_score": 4
-      },
-      {
-        "symbol": "PIEVERSEUSDT",
-        "actual_symbol": "PIEVERSEUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 20.291322381527802,
-        "volume_ccy": 18258555.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "ESPUSDT",
-        "actual_symbol": "ESPUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 32.85731007842678,
-        "volume_ccy": 165635300.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "SAPIENUSDT",
-        "actual_symbol": "SAPIENUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 30.528375733855178,
-        "volume_ccy": 89248850.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "SPXUSDT",
-        "actual_symbol": "SPXUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 16.342412451361866,
-        "volume_ccy": 2461344.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "PONSUSDT",
-        "actual_symbol": "PONSUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 15.235267245317502,
-        "volume_ccy": 115337630.0,
-        "trend_score": 3
+        "side_score": 5,
+        "change_pct": 11.819658813972374,
+        "volume_ccy": 15334228.0,
+        "trend_score": 5
       }
     ],
-    "alt_watchlist_at": "2026-12-07T17:19:21+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-08T06:56:47+08:00",
+    "alt_watchlist_count": 3,
     "alt_watchlist_symbols": [
-      "PEPEUSDT",
-      "LABUSDT",
-      "RAVEUSDT",
-      "PIEVERSEUSDT",
-      "ESPUSDT",
-      "SAPIENUSDT",
-      "SPXUSDT",
-      "PONSUSDT"
+      "MSTUUSDT",
+      "AKEUSDT",
+      "GRASSUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "PEPEUSDT",
-      "LABUSDT",
-      "RAVEUSDT",
-      "PIEVERSEUSDT",
-      "ESPUSDT",
-      "SAPIENUSDT",
-      "SPXUSDT",
-      "PONSUSDT"
+      "MSTUUSDT",
+      "AKEUSDT",
+      "GRASSUSDT"
     ]
   },
   "signals": {
