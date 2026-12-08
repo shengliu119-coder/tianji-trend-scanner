@@ -8,116 +8,104 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-08T16:03:24+08:00",
+    "last_scan_at": "2026-12-09T04:05:01+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 7,
     "last_okx_discovery_symbols": [
-      "ACTUSDT",
+      "SENTUSDT",
+      "SPACEUSDT",
       "ZHIPUUSDT",
+      "JELLYJELLYUSDT",
       "AKEUSDT",
-      "NMRUSDT",
-      "ZETAUSDT",
-      "EDENUSDT",
-      "INITUSDT",
-      "COAIUSDT"
+      "SLXUSDT",
+      "CPUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "ACTUSDT",
-        "actual_symbol": "ACTUSDT",
+        "symbol": "SENTUSDT",
+        "actual_symbol": "SENTUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 17.822715842414073,
-        "volume_ccy": 304821232.0,
-        "trend_score": 7
+        "side_score": 5,
+        "change_pct": 11.88940092165898,
+        "volume_ccy": 74510800.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "SPACEUSDT",
+        "actual_symbol": "SPACEUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 11.59420289855072,
+        "volume_ccy": 495449400.0,
+        "trend_score": 5
       },
       {
         "symbol": "ZHIPUUSDT",
         "actual_symbol": "ZHIPUUSDT",
         "side": "long",
-        "side_score": 6,
-        "change_pct": 12.960436562073676,
-        "volume_ccy": 608165.64,
-        "trend_score": 6
+        "side_score": 4,
+        "change_pct": 15.757146231986773,
+        "volume_ccy": 611661.51,
+        "trend_score": 4
+      },
+      {
+        "symbol": "JELLYJELLYUSDT",
+        "actual_symbol": "JELLYJELLYUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 11.430753564154788,
+        "volume_ccy": 26919900.0,
+        "trend_score": 4
       },
       {
         "symbol": "AKEUSDT",
         "actual_symbol": "AKEUSDT",
         "side": "short",
-        "side_score": 6,
-        "change_pct": 10.616169544740965,
-        "volume_ccy": 26713287100.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "NMRUSDT",
-        "actual_symbol": "NMRUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 18.042620363062348,
-        "volume_ccy": 556822.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "ZETAUSDT",
-        "actual_symbol": "ZETAUSDT",
-        "side": "long",
         "side_score": 3,
-        "change_pct": 131.95395998903808,
-        "volume_ccy": 1526053830.0,
+        "change_pct": 13.367799113737059,
+        "volume_ccy": 33292150100.0,
         "trend_score": 3
       },
       {
-        "symbol": "EDENUSDT",
-        "actual_symbol": "EDENUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 63.7221494102228,
-        "volume_ccy": 630501353.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "INITUSDT",
-        "actual_symbol": "INITUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 12.882816798092787,
-        "volume_ccy": 34377530.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "COAIUSDT",
-        "actual_symbol": "COAIUSDT",
+        "symbol": "SLXUSDT",
+        "actual_symbol": "SLXUSDT",
         "side": "short",
         "side_score": 3,
-        "change_pct": 11.933860531991376,
-        "volume_ccy": 2654453.8,
+        "change_pct": 10.78154425612053,
+        "volume_ccy": 148626610.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "CPUSDT",
+        "actual_symbol": "CPUSDT",
+        "side": "short",
+        "side_score": 3,
+        "change_pct": 9.57661290322581,
+        "volume_ccy": 2492393400.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-08T16:03:24+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-09T04:05:01+08:00",
+    "alt_watchlist_count": 7,
     "alt_watchlist_symbols": [
-      "ACTUSDT",
+      "SENTUSDT",
+      "SPACEUSDT",
       "ZHIPUUSDT",
+      "JELLYJELLYUSDT",
       "AKEUSDT",
-      "NMRUSDT",
-      "ZETAUSDT",
-      "EDENUSDT",
-      "INITUSDT",
-      "COAIUSDT"
+      "SLXUSDT",
+      "CPUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "ACTUSDT",
+      "SENTUSDT",
+      "SPACEUSDT",
       "ZHIPUUSDT",
+      "JELLYJELLYUSDT",
       "AKEUSDT",
-      "NMRUSDT",
-      "ZETAUSDT",
-      "EDENUSDT",
-      "INITUSDT",
-      "COAIUSDT"
+      "SLXUSDT",
+      "CPUSDT"
     ]
   },
   "signals": {
