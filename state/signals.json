@@ -8,92 +8,104 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-12T00:02:08+08:00",
+    "last_scan_at": "2026-12-12T16:03:23+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 6,
+    "last_okx_discovery_count": 7,
     "last_okx_discovery_symbols": [
+      "CASHCATUSDT",
+      "BARDUSDT",
       "RIVERUSDT",
-      "NESUSDT",
-      "ALGOUSDT",
-      "CAPUSDT",
-      "GRASSUSDT",
-      "LABUSDT"
+      "PONSUSDT",
+      "MUUUSDT",
+      "AKEUSDT",
+      "DATAUSDT"
     ],
     "alt_watchlist": [
+      {
+        "symbol": "CASHCATUSDT",
+        "actual_symbol": "CASHCATUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 11.553144464536865,
+        "volume_ccy": 110620870.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "BARDUSDT",
+        "actual_symbol": "BARDUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 55.68690668099588,
+        "volume_ccy": 615031211.0,
+        "trend_score": 5
+      },
       {
         "symbol": "RIVERUSDT",
         "actual_symbol": "RIVERUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 61.05654761904762,
-        "volume_ccy": 81620435.6,
-        "trend_score": 7
-      },
-      {
-        "symbol": "NESUSDT",
-        "actual_symbol": "NESUSDT",
-        "side": "short",
-        "side_score": 6,
-        "change_pct": 16.11111111111111,
-        "volume_ccy": 114962000.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "ALGOUSDT",
-        "actual_symbol": "ALGOUSDT",
-        "side": "long",
-        "side_score": 6,
-        "change_pct": 11.580086580086583,
-        "volume_ccy": 266766900.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "CAPUSDT",
-        "actual_symbol": "CAPUSDT",
-        "side": "long",
         "side_score": 5,
-        "change_pct": 29.715943188637727,
-        "volume_ccy": 124764500.0,
+        "change_pct": 47.65307552192799,
+        "volume_ccy": 146867353.8,
         "trend_score": 5
       },
       {
-        "symbol": "GRASSUSDT",
-        "actual_symbol": "GRASSUSDT",
+        "symbol": "PONSUSDT",
+        "actual_symbol": "PONSUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 25.30517341600465,
+        "volume_ccy": 310438780.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "MUUUSDT",
+        "actual_symbol": "MUUUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 15.32921810699587,
-        "volume_ccy": 20310119.0,
+        "change_pct": 18.518203470568217,
+        "volume_ccy": 651915.93,
         "trend_score": 4
       },
       {
-        "symbol": "LABUSDT",
-        "actual_symbol": "LABUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 12.864721485411138,
-        "volume_ccy": 122431272.0,
-        "trend_score": 4
+        "symbol": "AKEUSDT",
+        "actual_symbol": "AKEUSDT",
+        "side": "short",
+        "side_score": 3,
+        "change_pct": 10.497135464793933,
+        "volume_ccy": 34415425300.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "DATAUSDT",
+        "actual_symbol": "DATAUSDT",
+        "side": "short",
+        "side_score": 3,
+        "change_pct": 9.057225195553729,
+        "volume_ccy": 69349930.0,
+        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-12T00:02:08+08:00",
-    "alt_watchlist_count": 6,
+    "alt_watchlist_at": "2026-12-12T16:03:22+08:00",
+    "alt_watchlist_count": 7,
     "alt_watchlist_symbols": [
+      "CASHCATUSDT",
+      "BARDUSDT",
       "RIVERUSDT",
-      "NESUSDT",
-      "ALGOUSDT",
-      "CAPUSDT",
-      "GRASSUSDT",
-      "LABUSDT"
+      "PONSUSDT",
+      "MUUUSDT",
+      "AKEUSDT",
+      "DATAUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
+      "CASHCATUSDT",
+      "BARDUSDT",
       "RIVERUSDT",
-      "NESUSDT",
-      "ALGOUSDT",
-      "CAPUSDT",
-      "GRASSUSDT",
-      "LABUSDT"
+      "PONSUSDT",
+      "MUUUSDT",
+      "AKEUSDT",
+      "DATAUSDT"
     ]
   },
   "signals": {
