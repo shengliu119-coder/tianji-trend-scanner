@@ -2,122 +2,62 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "弱",
+    "last_market_state": "震荡",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-13T07:44:34+08:00",
+    "last_scan_at": "2026-12-13T18:22:17+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 3,
     "last_okx_discovery_symbols": [
-      "CTUSDT",
-      "MUBARAKUSDT",
-      "ALLOUSDT",
-      "SHELLUSDT",
-      "DGAIUSDT",
-      "INITUSDT",
-      "RLSUSDT",
-      "ACTUSDT"
+      "MONUSDT",
+      "UBUSDT",
+      "SENTUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "CTUSDT",
-        "actual_symbol": "CTUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 6.237553342816501,
-        "volume_ccy": 10001320.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "MUBARAKUSDT",
-        "actual_symbol": "MUBARAKUSDT",
-        "side": "long",
+        "symbol": "MONUSDT",
+        "actual_symbol": "MONUSDT",
+        "side": "short",
         "side_score": 6,
-        "change_pct": 4.115978079210233,
-        "volume_ccy": 27562800.0,
+        "change_pct": 9.822580645161294,
+        "volume_ccy": 6984448000.0,
         "trend_score": 6
       },
       {
-        "symbol": "ALLOUSDT",
-        "actual_symbol": "ALLOUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 10.689024874831112,
-        "volume_ccy": 114354880.0,
-        "trend_score": 5
+        "symbol": "UBUSDT",
+        "actual_symbol": "UBUSDT",
+        "side": "short",
+        "side_score": 3,
+        "change_pct": 6.912576241649725,
+        "volume_ccy": 142092800.0,
+        "trend_score": 3
       },
       {
-        "symbol": "SHELLUSDT",
-        "actual_symbol": "SHELLUSDT",
+        "symbol": "SENTUSDT",
+        "actual_symbol": "SENTUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 11.898824367652294,
-        "volume_ccy": 223251920.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "DGAIUSDT",
-        "actual_symbol": "DGAIUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 8.493150684931514,
-        "volume_ccy": 4871750.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "INITUSDT",
-        "actual_symbol": "INITUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 8.078824898196633,
-        "volume_ccy": 49471540.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "RLSUSDT",
-        "actual_symbol": "RLSUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 7.042869641294831,
-        "volume_ccy": 726254700.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "ACTUSDT",
-        "actual_symbol": "ACTUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 4.356029532403611,
-        "volume_ccy": 77971752.0,
-        "trend_score": 4
+        "side_score": 3,
+        "change_pct": 5.531410509679977,
+        "volume_ccy": 51113200.0,
+        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-13T07:44:34+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-13T18:22:17+08:00",
+    "alt_watchlist_count": 3,
     "alt_watchlist_symbols": [
-      "CTUSDT",
-      "MUBARAKUSDT",
-      "ALLOUSDT",
-      "SHELLUSDT",
-      "DGAIUSDT",
-      "INITUSDT",
-      "RLSUSDT",
-      "ACTUSDT"
+      "MONUSDT",
+      "UBUSDT",
+      "SENTUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "CTUSDT",
-      "MUBARAKUSDT",
-      "ALLOUSDT",
-      "SHELLUSDT",
-      "DGAIUSDT",
-      "INITUSDT",
-      "RLSUSDT",
-      "ACTUSDT"
+      "MONUSDT",
+      "UBUSDT",
+      "SENTUSDT"
     ]
   },
   "signals": {
