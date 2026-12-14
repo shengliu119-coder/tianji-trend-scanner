@@ -2,59 +2,69 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "弱",
+    "last_market_state": "急跌",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-14T10:08:05+08:00",
+    "last_scan_at": "2026-12-15T01:22:24+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 7,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "SAPIENUSDT",
-      "LINEAUSDT",
-      "EDENUSDT",
-      "ENAUSDT",
+      "OPGUSDT",
+      "ANTHROPICUSDT",
+      "OUSDT",
+      "ALLOUSDT",
+      "BASEDUSDT",
       "SHELLUSDT",
-      "XDPUSDT",
-      "SPKUSDT"
+      "SOXSUSDT",
+      "AUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "SAPIENUSDT",
-        "actual_symbol": "SAPIENUSDT",
+        "symbol": "OPGUSDT",
+        "actual_symbol": "OPGUSDT",
         "side": "long",
         "side_score": 7,
-        "change_pct": 12.7962085308057,
-        "volume_ccy": 16507020.0,
+        "change_pct": 5.396524025120496,
+        "volume_ccy": 2003090.0,
         "trend_score": 7
       },
       {
-        "symbol": "LINEAUSDT",
-        "actual_symbol": "LINEAUSDT",
+        "symbol": "ANTHROPICUSDT",
+        "actual_symbol": "ANTHROPICUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 4.6294754371357225,
+        "volume_ccy": 2228094.614,
+        "trend_score": 7
+      },
+      {
+        "symbol": "OUSDT",
+        "actual_symbol": "OUSDT",
         "side": "long",
         "side_score": 6,
-        "change_pct": 6.313281715306729,
-        "volume_ccy": 367237200.0,
+        "change_pct": 51.21909043748919,
+        "volume_ccy": 47780800.0,
         "trend_score": 6
       },
       {
-        "symbol": "EDENUSDT",
-        "actual_symbol": "EDENUSDT",
+        "symbol": "ALLOUSDT",
+        "actual_symbol": "ALLOUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 49.35541231384752,
-        "volume_ccy": 1981522299.0,
-        "trend_score": 5
+        "side_score": 6,
+        "change_pct": 5.502615175180908,
+        "volume_ccy": 47862630.0,
+        "trend_score": 6
       },
       {
-        "symbol": "ENAUSDT",
-        "actual_symbol": "ENAUSDT",
+        "symbol": "BASEDUSDT",
+        "actual_symbol": "BASEDUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 4.0590405904059095,
-        "volume_ccy": 220576060.0,
+        "change_pct": 5.492610837438431,
+        "volume_ccy": 119877910.0,
         "trend_score": 5
       },
       {
@@ -62,50 +72,52 @@
         "actual_symbol": "SHELLUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 15.310077519379847,
-        "volume_ccy": 248102480.0,
+        "change_pct": 6.310942578548209,
+        "volume_ccy": 107567520.0,
         "trend_score": 4
       },
       {
-        "symbol": "XDPUSDT",
-        "actual_symbol": "XDPUSDT",
-        "side": "short",
-        "side_score": 4,
-        "change_pct": 7.880262322826308,
-        "volume_ccy": 632151000.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "SPKUSDT",
-        "actual_symbol": "SPKUSDT",
+        "symbol": "SOXSUSDT",
+        "actual_symbol": "SOXSUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 6.036536934074664,
-        "volume_ccy": 128739700.0,
+        "change_pct": 6.989359482578764,
+        "volume_ccy": 2242198.6,
+        "trend_score": 3
+      },
+      {
+        "symbol": "AUSDT",
+        "actual_symbol": "AUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 5.537705537705541,
+        "volume_ccy": 5426080.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-14T10:08:05+08:00",
-    "alt_watchlist_count": 7,
+    "alt_watchlist_at": "2026-12-15T01:22:24+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "SAPIENUSDT",
-      "LINEAUSDT",
-      "EDENUSDT",
-      "ENAUSDT",
+      "OPGUSDT",
+      "ANTHROPICUSDT",
+      "OUSDT",
+      "ALLOUSDT",
+      "BASEDUSDT",
       "SHELLUSDT",
-      "XDPUSDT",
-      "SPKUSDT"
+      "SOXSUSDT",
+      "AUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "SAPIENUSDT",
-      "LINEAUSDT",
-      "EDENUSDT",
-      "ENAUSDT",
+      "OPGUSDT",
+      "ANTHROPICUSDT",
+      "OUSDT",
+      "ALLOUSDT",
+      "BASEDUSDT",
       "SHELLUSDT",
-      "XDPUSDT",
-      "SPKUSDT"
+      "SOXSUSDT",
+      "AUSDT"
     ]
   },
   "signals": {
