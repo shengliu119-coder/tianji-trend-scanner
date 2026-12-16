@@ -2,122 +2,122 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "急跌",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-16T14:47:49+08:00",
+    "last_scan_at": "2026-12-17T01:41:42+08:00",
     "last_candidates": 0,
     "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "WOOUSDT",
-      "PONSUSDT",
-      "TRUMPUSDT",
-      "FLOCKUSDT",
       "TRUTHUSDT",
-      "VVVUSDT",
-      "LABUSDT",
-      "CFXUSDT"
+      "SNXXUSDT",
+      "ACTUSDT",
+      "UBUSDT",
+      "BARDUSDT",
+      "OUSDT",
+      "TRIAUSDT",
+      "VVVUSDT"
     ],
     "alt_watchlist": [
-      {
-        "symbol": "WOOUSDT",
-        "actual_symbol": "WOOUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 17.292919171676687,
-        "volume_ccy": 333101610.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "PONSUSDT",
-        "actual_symbol": "PONSUSDT",
-        "side": "long",
-        "side_score": 6,
-        "change_pct": 12.890835061842198,
-        "volume_ccy": 147202120.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "TRUMPUSDT",
-        "actual_symbol": "TRUMPUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 13.797433035714285,
-        "volume_ccy": 121685652.9,
-        "trend_score": 5
-      },
-      {
-        "symbol": "FLOCKUSDT",
-        "actual_symbol": "FLOCKUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 8.388704318936881,
-        "volume_ccy": 16087600.0,
-        "trend_score": 5
-      },
       {
         "symbol": "TRUTHUSDT",
         "actual_symbol": "TRUTHUSDT",
         "side": "short",
-        "side_score": 4,
-        "change_pct": 25.37412703691386,
-        "volume_ccy": 1111084700.0,
-        "trend_score": 4
+        "side_score": 6,
+        "change_pct": 25.162907268170432,
+        "volume_ccy": 1749583300.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "SNXXUSDT",
+        "actual_symbol": "SNXXUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 10.017761989342807,
+        "volume_ccy": 3319161.6,
+        "trend_score": 6
+      },
+      {
+        "symbol": "ACTUSDT",
+        "actual_symbol": "ACTUSDT",
+        "side": "short",
+        "side_score": 6,
+        "change_pct": 5.302212628170536,
+        "volume_ccy": 308920728.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "UBUSDT",
+        "actual_symbol": "UBUSDT",
+        "side": "short",
+        "side_score": 6,
+        "change_pct": 5.270034843205587,
+        "volume_ccy": 28018200.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "BARDUSDT",
+        "actual_symbol": "BARDUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 14.642640823743184,
+        "volume_ccy": 389184604.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "OUSDT",
+        "actual_symbol": "OUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 8.48526658125555,
+        "volume_ccy": 64889310.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "TRIAUSDT",
+        "actual_symbol": "TRIAUSDT",
+        "side": "short",
+        "side_score": 5,
+        "change_pct": 6.824644549763035,
+        "volume_ccy": 373261500.0,
+        "trend_score": 5
       },
       {
         "symbol": "VVVUSDT",
         "actual_symbol": "VVVUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 13.379882996791839,
-        "volume_ccy": 569572.3,
+        "change_pct": 6.861773975686631,
+        "volume_ccy": 783692.4,
         "trend_score": 4
-      },
-      {
-        "symbol": "LABUSDT",
-        "actual_symbol": "LABUSDT",
-        "side": "short",
-        "side_score": 4,
-        "change_pct": 11.26840317100794,
-        "volume_ccy": 213433270.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "CFXUSDT",
-        "actual_symbol": "CFXUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 8.804809052333802,
-        "volume_ccy": 300515360.0,
-        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-16T14:47:49+08:00",
+    "alt_watchlist_at": "2026-12-17T01:41:42+08:00",
     "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "WOOUSDT",
-      "PONSUSDT",
-      "TRUMPUSDT",
-      "FLOCKUSDT",
       "TRUTHUSDT",
-      "VVVUSDT",
-      "LABUSDT",
-      "CFXUSDT"
+      "SNXXUSDT",
+      "ACTUSDT",
+      "UBUSDT",
+      "BARDUSDT",
+      "OUSDT",
+      "TRIAUSDT",
+      "VVVUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "WOOUSDT",
-      "PONSUSDT",
-      "TRUMPUSDT",
-      "FLOCKUSDT",
       "TRUTHUSDT",
-      "VVVUSDT",
-      "LABUSDT",
-      "CFXUSDT"
+      "SNXXUSDT",
+      "ACTUSDT",
+      "UBUSDT",
+      "BARDUSDT",
+      "OUSDT",
+      "TRIAUSDT",
+      "VVVUSDT"
     ]
   },
   "signals": {
