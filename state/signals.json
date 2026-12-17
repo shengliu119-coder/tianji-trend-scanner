@@ -8,116 +8,116 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-18T01:01:40+08:00",
+    "last_scan_at": "2026-12-18T04:58:12+08:00",
     "last_candidates": 0,
     "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
       "RIVERUSDT",
-      "INITUSDT",
-      "INTWUSDT",
-      "KORUUSDT",
-      "NVDLUSDT",
+      "SKYUSDT",
       "ARXUSDT",
+      "NMRUSDT",
+      "MMTUSDT",
+      "SOXLUSDT",
       "FETUSDT",
-      "SOXLUSDT"
+      "ZILUSDT"
     ],
     "alt_watchlist": [
       {
         "symbol": "RIVERUSDT",
         "actual_symbol": "RIVERUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 24.730373714572366,
-        "volume_ccy": 65229093.3,
-        "trend_score": 7
-      },
-      {
-        "symbol": "INITUSDT",
-        "actual_symbol": "INITUSDT",
-        "side": "long",
         "side_score": 6,
-        "change_pct": 45.353996527554486,
-        "volume_ccy": 350660900.0,
+        "change_pct": 28.414405986903663,
+        "volume_ccy": 79928913.6,
         "trend_score": 6
       },
       {
-        "symbol": "INTWUSDT",
-        "actual_symbol": "INTWUSDT",
+        "symbol": "SKYUSDT",
+        "actual_symbol": "SKYUSDT",
         "side": "long",
         "side_score": 6,
-        "change_pct": 21.93671187247204,
-        "volume_ccy": 448049.4,
+        "change_pct": 15.497710291636535,
+        "volume_ccy": 48087300.0,
         "trend_score": 6
-      },
-      {
-        "symbol": "KORUUSDT",
-        "actual_symbol": "KORUUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 15.744389241048493,
-        "volume_ccy": 13541877.53,
-        "trend_score": 5
-      },
-      {
-        "symbol": "NVDLUSDT",
-        "actual_symbol": "NVDLUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 29.536314170806715,
-        "volume_ccy": 381087.3,
-        "trend_score": 4
       },
       {
         "symbol": "ARXUSDT",
         "actual_symbol": "ARXUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 20.726495726495735,
-        "volume_ccy": 23702280.0,
-        "trend_score": 4
+        "side_score": 3,
+        "change_pct": 27.89880534082922,
+        "volume_ccy": 27520790.0,
+        "trend_score": 3
       },
       {
-        "symbol": "FETUSDT",
-        "actual_symbol": "FETUSDT",
+        "symbol": "NMRUSDT",
+        "actual_symbol": "NMRUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 16.59085165529442,
-        "volume_ccy": 19346590.0,
-        "trend_score": 4
+        "side_score": 3,
+        "change_pct": 21.927223719676558,
+        "volume_ccy": 529886.9,
+        "trend_score": 3
+      },
+      {
+        "symbol": "MMTUSDT",
+        "actual_symbol": "MMTUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 19.290263876251135,
+        "volume_ccy": 67936940.0,
+        "trend_score": 3
       },
       {
         "symbol": "SOXLUSDT",
         "actual_symbol": "SOXLUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 28.613569321533934,
-        "volume_ccy": 32391318.64,
+        "change_pct": 18.85467314964883,
+        "volume_ccy": 31949698.62,
+        "trend_score": 3
+      },
+      {
+        "symbol": "FETUSDT",
+        "actual_symbol": "FETUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 16.86762120070334,
+        "volume_ccy": 24900870.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "ZILUSDT",
+        "actual_symbol": "ZILUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 15.62544471324889,
+        "volume_ccy": 1715460600.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-18T01:01:40+08:00",
+    "alt_watchlist_at": "2026-12-18T04:58:12+08:00",
     "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
       "RIVERUSDT",
-      "INITUSDT",
-      "INTWUSDT",
-      "KORUUSDT",
-      "NVDLUSDT",
+      "SKYUSDT",
       "ARXUSDT",
+      "NMRUSDT",
+      "MMTUSDT",
+      "SOXLUSDT",
       "FETUSDT",
-      "SOXLUSDT"
+      "ZILUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
       "RIVERUSDT",
-      "INITUSDT",
-      "INTWUSDT",
-      "KORUUSDT",
-      "NVDLUSDT",
+      "SKYUSDT",
       "ARXUSDT",
+      "NMRUSDT",
+      "MMTUSDT",
+      "SOXLUSDT",
       "FETUSDT",
-      "SOXLUSDT"
+      "ZILUSDT"
     ]
   },
   "signals": {
