@@ -8,54 +8,45 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-17T11:37:17+08:00",
+    "last_scan_at": "2026-12-17T18:37:07+08:00",
     "last_candidates": 0,
     "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "NOTUSDT",
-      "INITUSDT",
+      "SAPIENUSDT",
       "SNXXUSDT",
-      "LITUSDT",
+      "INITUSDT",
       "RIVERUSDT",
-      "PROSUSDT",
-      "AEONUSDT",
-      "BARDUSDT"
+      "EGLDUSDT",
+      "ENAUSDT",
+      "SOXLUSDT",
+      "FARTCOINUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "NOTUSDT",
-        "actual_symbol": "NOTUSDT",
+        "symbol": "SAPIENUSDT",
+        "actual_symbol": "SAPIENUSDT",
         "side": "long",
         "side_score": 7,
-        "change_pct": 97.46666666666668,
-        "volume_ccy": 34912346900.0,
+        "change_pct": 13.329735563950349,
+        "volume_ccy": 35373060.0,
         "trend_score": 7
-      },
-      {
-        "symbol": "INITUSDT",
-        "actual_symbol": "INITUSDT",
-        "side": "long",
-        "side_score": 6,
-        "change_pct": 11.858664085188757,
-        "volume_ccy": 123411400.0,
-        "trend_score": 6
       },
       {
         "symbol": "SNXXUSDT",
         "actual_symbol": "SNXXUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 24.813379270743603,
-        "volume_ccy": 3351906.9,
-        "trend_score": 5
+        "side_score": 6,
+        "change_pct": 28.497445587514882,
+        "volume_ccy": 3594833.3,
+        "trend_score": 6
       },
       {
-        "symbol": "LITUSDT",
-        "actual_symbol": "LITUSDT",
+        "symbol": "INITUSDT",
+        "actual_symbol": "INITUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 13.906314391684605,
-        "volume_ccy": 13609442.0,
+        "change_pct": 26.473305006465914,
+        "volume_ccy": 270204140.0,
         "trend_score": 5
       },
       {
@@ -63,61 +54,70 @@
         "actual_symbol": "RIVERUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 10.556172154396352,
-        "volume_ccy": 52049085.2,
+        "change_pct": 13.329065300896282,
+        "volume_ccy": 53315133.9,
         "trend_score": 5
       },
       {
-        "symbol": "PROSUSDT",
-        "actual_symbol": "PROSUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 7.981809628351881,
-        "volume_ccy": 1696571.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "AEONUSDT",
-        "actual_symbol": "AEONUSDT",
+        "symbol": "EGLDUSDT",
+        "actual_symbol": "EGLDUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 33.55263157894737,
-        "volume_ccy": 283568980.0,
+        "change_pct": 16.462736373748598,
+        "volume_ccy": 1855139.7,
         "trend_score": 4
       },
       {
-        "symbol": "BARDUSDT",
-        "actual_symbol": "BARDUSDT",
+        "symbol": "ENAUSDT",
+        "actual_symbol": "ENAUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 11.419297727943341,
-        "volume_ccy": 432382097.0,
+        "change_pct": 13.035950707811391,
+        "volume_ccy": 488150940.0,
         "trend_score": 4
+      },
+      {
+        "symbol": "SOXLUSDT",
+        "actual_symbol": "SOXLUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 23.28469419434958,
+        "volume_ccy": 32781172.07,
+        "trend_score": 3
+      },
+      {
+        "symbol": "FARTCOINUSDT",
+        "actual_symbol": "FARTCOINUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 17.160946351216253,
+        "volume_ccy": 99306876.0,
+        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-17T11:37:17+08:00",
+    "alt_watchlist_at": "2026-12-17T18:37:07+08:00",
     "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "NOTUSDT",
-      "INITUSDT",
+      "SAPIENUSDT",
       "SNXXUSDT",
-      "LITUSDT",
+      "INITUSDT",
       "RIVERUSDT",
-      "PROSUSDT",
-      "AEONUSDT",
-      "BARDUSDT"
+      "EGLDUSDT",
+      "ENAUSDT",
+      "SOXLUSDT",
+      "FARTCOINUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "NOTUSDT",
-      "INITUSDT",
+      "SAPIENUSDT",
       "SNXXUSDT",
-      "LITUSDT",
+      "INITUSDT",
       "RIVERUSDT",
-      "PROSUSDT",
-      "AEONUSDT",
-      "BARDUSDT"
+      "EGLDUSDT",
+      "ENAUSDT",
+      "SOXLUSDT",
+      "FARTCOINUSDT"
     ]
   },
   "signals": {
