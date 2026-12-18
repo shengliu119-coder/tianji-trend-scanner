@@ -2,62 +2,74 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "弱",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-18T08:06:17+08:00",
+    "last_scan_at": "2026-12-18T12:40:57+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 3,
+    "last_okx_discovery_count": 4,
     "last_okx_discovery_symbols": [
+      "STRKUSDT",
+      "OUSDT",
       "RIVERUSDT",
-      "CPUSDT",
-      "ONEUSDT"
+      "SAPIENUSDT"
     ],
     "alt_watchlist": [
+      {
+        "symbol": "STRKUSDT",
+        "actual_symbol": "STRKUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 11.885353668156707,
+        "volume_ccy": 3264848079.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "OUSDT",
+        "actual_symbol": "OUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 12.263291139240504,
+        "volume_ccy": 104482240.0,
+        "trend_score": 5
+      },
       {
         "symbol": "RIVERUSDT",
         "actual_symbol": "RIVERUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 16.353127833182228,
-        "volume_ccy": 84663286.8,
+        "change_pct": 12.62985237834883,
+        "volume_ccy": 83203957.2,
         "trend_score": 4
       },
       {
-        "symbol": "CPUSDT",
-        "actual_symbol": "CPUSDT",
+        "symbol": "SAPIENUSDT",
+        "actual_symbol": "SAPIENUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 15.00761808024379,
-        "volume_ccy": 149426200.0,
+        "change_pct": 10.301441677588455,
+        "volume_ccy": 27218540.0,
         "trend_score": 4
-      },
-      {
-        "symbol": "ONEUSDT",
-        "actual_symbol": "ONEUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 16.229487013826077,
-        "volume_ccy": 2486519200.0,
-        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-18T08:06:17+08:00",
-    "alt_watchlist_count": 3,
+    "alt_watchlist_at": "2026-12-18T12:40:57+08:00",
+    "alt_watchlist_count": 4,
     "alt_watchlist_symbols": [
+      "STRKUSDT",
+      "OUSDT",
       "RIVERUSDT",
-      "CPUSDT",
-      "ONEUSDT"
+      "SAPIENUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
+      "STRKUSDT",
+      "OUSDT",
       "RIVERUSDT",
-      "CPUSDT",
-      "ONEUSDT"
+      "SAPIENUSDT"
     ]
   },
   "signals": {
