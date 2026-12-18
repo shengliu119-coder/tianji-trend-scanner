@@ -2,74 +2,86 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "弱",
+    "last_market_state": "急跌",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-18T12:40:57+08:00",
+    "last_scan_at": "2026-12-18T18:53:25+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 4,
+    "last_okx_discovery_count": 5,
     "last_okx_discovery_symbols": [
-      "STRKUSDT",
-      "OUSDT",
+      "GRVTUSDT",
       "RIVERUSDT",
-      "SAPIENUSDT"
+      "ARXUSDT",
+      "INITUSDT",
+      "AKEUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "STRKUSDT",
-        "actual_symbol": "STRKUSDT",
+        "symbol": "GRVTUSDT",
+        "actual_symbol": "GRVTUSDT",
         "side": "long",
-        "side_score": 6,
-        "change_pct": 11.885353668156707,
-        "volume_ccy": 3264848079.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "OUSDT",
-        "actual_symbol": "OUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 12.263291139240504,
-        "volume_ccy": 104482240.0,
-        "trend_score": 5
+        "side_score": 7,
+        "change_pct": 8.732349925061133,
+        "volume_ccy": 60517490.0,
+        "trend_score": 7
       },
       {
         "symbol": "RIVERUSDT",
         "actual_symbol": "RIVERUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 12.62985237834883,
-        "volume_ccy": 83203957.2,
-        "trend_score": 4
+        "side_score": 6,
+        "change_pct": 22.7696859353664,
+        "volume_ccy": 90205214.5,
+        "trend_score": 6
       },
       {
-        "symbol": "SAPIENUSDT",
-        "actual_symbol": "SAPIENUSDT",
+        "symbol": "ARXUSDT",
+        "actual_symbol": "ARXUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 10.301441677588455,
-        "volume_ccy": 27218540.0,
-        "trend_score": 4
+        "side_score": 5,
+        "change_pct": 18.985776128633255,
+        "volume_ccy": 36840150.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "INITUSDT",
+        "actual_symbol": "INITUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 26.689461936648147,
+        "volume_ccy": 336473780.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "AKEUSDT",
+        "actual_symbol": "AKEUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 23.407407407407415,
+        "volume_ccy": 58624247000.0,
+        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-18T12:40:57+08:00",
-    "alt_watchlist_count": 4,
+    "alt_watchlist_at": "2026-12-18T18:53:25+08:00",
+    "alt_watchlist_count": 5,
     "alt_watchlist_symbols": [
-      "STRKUSDT",
-      "OUSDT",
+      "GRVTUSDT",
       "RIVERUSDT",
-      "SAPIENUSDT"
+      "ARXUSDT",
+      "INITUSDT",
+      "AKEUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "STRKUSDT",
-      "OUSDT",
+      "GRVTUSDT",
       "RIVERUSDT",
-      "SAPIENUSDT"
+      "ARXUSDT",
+      "INITUSDT",
+      "AKEUSDT"
     ]
   },
   "signals": {
