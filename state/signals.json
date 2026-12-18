@@ -8,116 +8,104 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-19T00:39:12+08:00",
+    "last_scan_at": "2026-12-19T04:53:49+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 7,
     "last_okx_discovery_symbols": [
+      "GRVTUSDT",
       "RIVERUSDT",
-      "EDENUSDT",
+      "SAPIENUSDT",
       "ALLOUSDT",
-      "OLUSDT",
-      "ONEUSDT",
-      "MMTUSDT",
-      "ARXUSDT",
-      "MONUSDT"
+      "METUSDT",
+      "ANTHROPICUSDT",
+      "VIRTUALUSDT"
     ],
     "alt_watchlist": [
+      {
+        "symbol": "GRVTUSDT",
+        "actual_symbol": "GRVTUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 6.166240607328216,
+        "volume_ccy": 28752950.0,
+        "trend_score": 7
+      },
       {
         "symbol": "RIVERUSDT",
         "actual_symbol": "RIVERUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 23.894077799445757,
-        "volume_ccy": 85112447.3,
-        "trend_score": 7
+        "side_score": 6,
+        "change_pct": 7.672587438198121,
+        "volume_ccy": 78141590.6,
+        "trend_score": 6
       },
       {
-        "symbol": "EDENUSDT",
-        "actual_symbol": "EDENUSDT",
+        "symbol": "SAPIENUSDT",
+        "actual_symbol": "SAPIENUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 56.12071888775856,
-        "volume_ccy": 1158781300.0,
+        "change_pct": 5.857445306986589,
+        "volume_ccy": 13994300.0,
         "trend_score": 5
       },
       {
         "symbol": "ALLOUSDT",
         "actual_symbol": "ALLOUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 8.92057587655853,
-        "volume_ccy": 25505530.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "OLUSDT",
-        "actual_symbol": "OLUSDT",
-        "side": "long",
         "side_score": 4,
-        "change_pct": 18.017456359102244,
-        "volume_ccy": 861821100.0,
+        "change_pct": 11.259894459102885,
+        "volume_ccy": 38141100.0,
         "trend_score": 4
       },
       {
-        "symbol": "ONEUSDT",
-        "actual_symbol": "ONEUSDT",
+        "symbol": "METUSDT",
+        "actual_symbol": "METUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 8.432718949524164,
-        "volume_ccy": 3635977300.0,
+        "change_pct": 6.700701978302477,
+        "volume_ccy": 8162153.0,
         "trend_score": 4
       },
       {
-        "symbol": "MMTUSDT",
-        "actual_symbol": "MMTUSDT",
+        "symbol": "ANTHROPICUSDT",
+        "actual_symbol": "ANTHROPICUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 25.925925925925924,
-        "volume_ccy": 227149290.0,
+        "change_pct": 6.9449442245412065,
+        "volume_ccy": 3851089.088,
         "trend_score": 3
       },
       {
-        "symbol": "ARXUSDT",
-        "actual_symbol": "ARXUSDT",
+        "symbol": "VIRTUALUSDT",
+        "actual_symbol": "VIRTUALUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 20.85056113408151,
-        "volume_ccy": 36565930.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "MONUSDT",
-        "actual_symbol": "MONUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 14.696909404430302,
-        "volume_ccy": 2483739530.0,
+        "change_pct": 5.797623334533671,
+        "volume_ccy": 5316213.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-19T00:39:12+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-19T04:53:49+08:00",
+    "alt_watchlist_count": 7,
     "alt_watchlist_symbols": [
+      "GRVTUSDT",
       "RIVERUSDT",
-      "EDENUSDT",
+      "SAPIENUSDT",
       "ALLOUSDT",
-      "OLUSDT",
-      "ONEUSDT",
-      "MMTUSDT",
-      "ARXUSDT",
-      "MONUSDT"
+      "METUSDT",
+      "ANTHROPICUSDT",
+      "VIRTUALUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
+      "GRVTUSDT",
       "RIVERUSDT",
-      "EDENUSDT",
+      "SAPIENUSDT",
       "ALLOUSDT",
-      "OLUSDT",
-      "ONEUSDT",
-      "MMTUSDT",
-      "ARXUSDT",
-      "MONUSDT"
+      "METUSDT",
+      "ANTHROPICUSDT",
+      "VIRTUALUSDT"
     ]
   },
   "signals": {
