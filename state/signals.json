@@ -8,104 +8,116 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-20T03:18:41+08:00",
+    "last_scan_at": "2026-12-20T06:11:23+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 7,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
       "BARDUSDT",
-      "OLUSDT",
+      "CASHCATUSDT",
       "TRUSTUSDT",
+      "ZILUSDT",
       "PROSUSDT",
-      "USELESSUSDT",
-      "RLSUSDT",
-      "ENAUSDT"
+      "ENAUSDT",
+      "AEROUSDT",
+      "PYTHUSDT"
     ],
     "alt_watchlist": [
       {
         "symbol": "BARDUSDT",
         "actual_symbol": "BARDUSDT",
         "side": "long",
-        "side_score": 6,
-        "change_pct": 7.198520670981372,
-        "volume_ccy": 51717766.0,
-        "trend_score": 6
+        "side_score": 7,
+        "change_pct": 12.62353406245883,
+        "volume_ccy": 107276530.0,
+        "trend_score": 7
       },
       {
-        "symbol": "OLUSDT",
-        "actual_symbol": "OLUSDT",
+        "symbol": "CASHCATUSDT",
+        "actual_symbol": "CASHCATUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 26.717976910390327,
-        "volume_ccy": 4353256200.0,
-        "trend_score": 4
+        "side_score": 7,
+        "change_pct": 8.102605863192192,
+        "volume_ccy": 60887620.0,
+        "trend_score": 7
       },
       {
         "symbol": "TRUSTUSDT",
         "actual_symbol": "TRUSTUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 15.079245283018865,
-        "volume_ccy": 86245700.0,
-        "trend_score": 4
+        "side_score": 5,
+        "change_pct": 19.173329310604917,
+        "volume_ccy": 90782740.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "ZILUSDT",
+        "actual_symbol": "ZILUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 13.559322033898303,
+        "volume_ccy": 2310887800.0,
+        "trend_score": 5
       },
       {
         "symbol": "PROSUSDT",
         "actual_symbol": "PROSUSDT",
         "side": "short",
-        "side_score": 4,
-        "change_pct": 9.698078682525168,
-        "volume_ccy": 2692466.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "USELESSUSDT",
-        "actual_symbol": "USELESSUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 23.601801999780257,
-        "volume_ccy": 156724390.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "RLSUSDT",
-        "actual_symbol": "RLSUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 11.484365918865501,
-        "volume_ccy": 129856400.0,
-        "trend_score": 3
+        "side_score": 5,
+        "change_pct": 10.426974528129021,
+        "volume_ccy": 2581937.0,
+        "trend_score": 5
       },
       {
         "symbol": "ENAUSDT",
         "actual_symbol": "ENAUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 9.136968656075577,
-        "volume_ccy": 385049110.0,
+        "change_pct": 11.330170157068052,
+        "volume_ccy": 439089630.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "AEROUSDT",
+        "actual_symbol": "AEROUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 11.183144246353336,
+        "volume_ccy": 5711540.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "PYTHUSDT",
+        "actual_symbol": "PYTHUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 9.760765550239237,
+        "volume_ccy": 28205420.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-20T03:18:41+08:00",
-    "alt_watchlist_count": 7,
+    "alt_watchlist_at": "2026-12-20T06:11:23+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
       "BARDUSDT",
-      "OLUSDT",
+      "CASHCATUSDT",
       "TRUSTUSDT",
+      "ZILUSDT",
       "PROSUSDT",
-      "USELESSUSDT",
-      "RLSUSDT",
-      "ENAUSDT"
+      "ENAUSDT",
+      "AEROUSDT",
+      "PYTHUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
       "BARDUSDT",
-      "OLUSDT",
+      "CASHCATUSDT",
       "TRUSTUSDT",
+      "ZILUSDT",
       "PROSUSDT",
-      "USELESSUSDT",
-      "RLSUSDT",
-      "ENAUSDT"
+      "ENAUSDT",
+      "AEROUSDT",
+      "PYTHUSDT"
     ]
   },
   "signals": {
