@@ -8,80 +8,68 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-19T18:09:35+08:00",
+    "last_scan_at": "2026-12-19T23:33:31+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 5,
+    "last_okx_discovery_count": 4,
     "last_okx_discovery_symbols": [
-      "EDENUSDT",
-      "ALLOUSDT",
       "TRUSTUSDT",
-      "MUBARAKUSDT",
-      "APTUSDT"
+      "SNXXUSDT",
+      "STRKUSDT",
+      "OLUSDT"
     ],
     "alt_watchlist": [
-      {
-        "symbol": "EDENUSDT",
-        "actual_symbol": "EDENUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 33.32799487508008,
-        "volume_ccy": 1881694215.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "ALLOUSDT",
-        "actual_symbol": "ALLOUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 16.451112260734604,
-        "volume_ccy": 43592690.0,
-        "trend_score": 5
-      },
       {
         "symbol": "TRUSTUSDT",
         "actual_symbol": "TRUSTUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 14.609908039157538,
-        "volume_ccy": 65154430.0,
+        "change_pct": 16.538287267784323,
+        "volume_ccy": 80081340.0,
         "trend_score": 5
       },
       {
-        "symbol": "MUBARAKUSDT",
-        "actual_symbol": "MUBARAKUSDT",
+        "symbol": "SNXXUSDT",
+        "actual_symbol": "SNXXUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 12.277128804180757,
-        "volume_ccy": 55389900.0,
+        "change_pct": 12.100548201631238,
+        "volume_ccy": 1341844.9,
         "trend_score": 5
       },
       {
-        "symbol": "APTUSDT",
-        "actual_symbol": "APTUSDT",
+        "symbol": "STRKUSDT",
+        "actual_symbol": "STRKUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 11.879518072289148,
+        "volume_ccy": 2854744993.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "OLUSDT",
+        "actual_symbol": "OLUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 13.319611878859162,
-        "volume_ccy": 20324883.0,
+        "change_pct": 22.834158415841568,
+        "volume_ccy": 3759073400.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-19T18:09:35+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2026-12-19T23:33:31+08:00",
+    "alt_watchlist_count": 4,
     "alt_watchlist_symbols": [
-      "EDENUSDT",
-      "ALLOUSDT",
       "TRUSTUSDT",
-      "MUBARAKUSDT",
-      "APTUSDT"
+      "SNXXUSDT",
+      "STRKUSDT",
+      "OLUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "EDENUSDT",
-      "ALLOUSDT",
       "TRUSTUSDT",
-      "MUBARAKUSDT",
-      "APTUSDT"
+      "SNXXUSDT",
+      "STRKUSDT",
+      "OLUSDT"
     ]
   },
   "signals": {
