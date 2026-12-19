@@ -2,122 +2,86 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "强",
+    "last_market_state": "震荡",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-19T12:20:47+08:00",
+    "last_scan_at": "2026-12-19T18:09:35+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 5,
     "last_okx_discovery_symbols": [
-      "BIOUSDT",
-      "TRUSTUSDT",
       "EDENUSDT",
-      "AXISUSDT",
-      "MMTUSDT",
-      "INITUSDT",
-      "MONUSDT",
-      "PUMPUSDT"
+      "ALLOUSDT",
+      "TRUSTUSDT",
+      "MUBARAKUSDT",
+      "APTUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "BIOUSDT",
-        "actual_symbol": "BIOUSDT",
+        "symbol": "EDENUSDT",
+        "actual_symbol": "EDENUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 11.90667739340306,
-        "volume_ccy": 137208043.0,
-        "trend_score": 7
+        "side_score": 5,
+        "change_pct": 33.32799487508008,
+        "volume_ccy": 1881694215.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "ALLOUSDT",
+        "actual_symbol": "ALLOUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 16.451112260734604,
+        "volume_ccy": 43592690.0,
+        "trend_score": 5
       },
       {
         "symbol": "TRUSTUSDT",
         "actual_symbol": "TRUSTUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 10.8041297077214,
-        "volume_ccy": 27170090.0,
+        "change_pct": 14.609908039157538,
+        "volume_ccy": 65154430.0,
         "trend_score": 5
       },
       {
-        "symbol": "EDENUSDT",
-        "actual_symbol": "EDENUSDT",
-        "side": "short",
-        "side_score": 4,
-        "change_pct": 19.836065573770494,
-        "volume_ccy": 1651833267.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "AXISUSDT",
-        "actual_symbol": "AXISUSDT",
+        "symbol": "MUBARAKUSDT",
+        "actual_symbol": "MUBARAKUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 14.98286273869757,
-        "volume_ccy": 124592230.0,
-        "trend_score": 4
+        "side_score": 5,
+        "change_pct": 12.277128804180757,
+        "volume_ccy": 55389900.0,
+        "trend_score": 5
       },
       {
-        "symbol": "MMTUSDT",
-        "actual_symbol": "MMTUSDT",
+        "symbol": "APTUSDT",
+        "actual_symbol": "APTUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 20.42615723732549,
-        "volume_ccy": 625987460.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "INITUSDT",
-        "actual_symbol": "INITUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 20.389121338912133,
-        "volume_ccy": 260373290.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "MONUSDT",
-        "actual_symbol": "MONUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 16.63986143758506,
-        "volume_ccy": 2256184310.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "PUMPUSDT",
-        "actual_symbol": "PUMPUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 12.232177639267631,
-        "volume_ccy": 18214550000.0,
+        "change_pct": 13.319611878859162,
+        "volume_ccy": 20324883.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-19T12:20:47+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-19T18:09:35+08:00",
+    "alt_watchlist_count": 5,
     "alt_watchlist_symbols": [
-      "BIOUSDT",
-      "TRUSTUSDT",
       "EDENUSDT",
-      "AXISUSDT",
-      "MMTUSDT",
-      "INITUSDT",
-      "MONUSDT",
-      "PUMPUSDT"
+      "ALLOUSDT",
+      "TRUSTUSDT",
+      "MUBARAKUSDT",
+      "APTUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "BIOUSDT",
-      "TRUSTUSDT",
       "EDENUSDT",
-      "AXISUSDT",
-      "MMTUSDT",
-      "INITUSDT",
-      "MONUSDT",
-      "PUMPUSDT"
+      "ALLOUSDT",
+      "TRUSTUSDT",
+      "MUBARAKUSDT",
+      "APTUSDT"
     ]
   },
   "signals": {
