@@ -8,80 +8,104 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-21T00:20:03+08:00",
+    "last_scan_at": "2026-12-21T04:12:23+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 5,
+    "last_okx_discovery_count": 7,
     "last_okx_discovery_symbols": [
-      "RIVERUSDT",
+      "STRKUSDT",
+      "ALGOUSDT",
+      "INITUSDT",
       "PROSUSDT",
-      "BARDUSDT",
-      "LUNAUSDT",
-      "VVVUSDT"
+      "ALLOUSDT",
+      "AEONUSDT",
+      "ARXUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "RIVERUSDT",
-        "actual_symbol": "RIVERUSDT",
+        "symbol": "STRKUSDT",
+        "actual_symbol": "STRKUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 9.0061565523307,
-        "volume_ccy": 97272586.9,
+        "change_pct": 22.558243727598573,
+        "volume_ccy": 5368476580.0,
         "trend_score": 5
+      },
+      {
+        "symbol": "ALGOUSDT",
+        "actual_symbol": "ALGOUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 9.63005892011978,
+        "volume_ccy": 127232250.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "INITUSDT",
+        "actual_symbol": "INITUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 31.025190870861053,
+        "volume_ccy": 451461720.0,
+        "trend_score": 4
       },
       {
         "symbol": "PROSUSDT",
         "actual_symbol": "PROSUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 11.934992381919757,
-        "volume_ccy": 8142648.0,
+        "change_pct": 11.02335741892119,
+        "volume_ccy": 8126469.0,
         "trend_score": 4
       },
       {
-        "symbol": "BARDUSDT",
-        "actual_symbol": "BARDUSDT",
+        "symbol": "ALLOUSDT",
+        "actual_symbol": "ALLOUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 5.804914744232709,
-        "volume_ccy": 244577691.0,
+        "change_pct": 8.999367052189417,
+        "volume_ccy": 26907550.0,
         "trend_score": 4
       },
       {
-        "symbol": "LUNAUSDT",
-        "actual_symbol": "LUNAUSDT",
+        "symbol": "AEONUSDT",
+        "actual_symbol": "AEONUSDT",
         "side": "long",
-        "side_score": 3,
-        "change_pct": 14.877521613832858,
-        "volume_ccy": 164133801.0,
-        "trend_score": 3
+        "side_score": 4,
+        "change_pct": 5.0104384133611575,
+        "volume_ccy": 174839120.0,
+        "trend_score": 4
       },
       {
-        "symbol": "VVVUSDT",
-        "actual_symbol": "VVVUSDT",
+        "symbol": "ARXUSDT",
+        "actual_symbol": "ARXUSDT",
         "side": "long",
-        "side_score": 3,
-        "change_pct": 13.971714580884175,
-        "volume_ccy": 841775.4,
-        "trend_score": 3
+        "side_score": 4,
+        "change_pct": 4.979253112033194,
+        "volume_ccy": 7622510.0,
+        "trend_score": 4
       }
     ],
-    "alt_watchlist_at": "2026-12-21T00:20:03+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2026-12-21T04:12:23+08:00",
+    "alt_watchlist_count": 7,
     "alt_watchlist_symbols": [
-      "RIVERUSDT",
+      "STRKUSDT",
+      "ALGOUSDT",
+      "INITUSDT",
       "PROSUSDT",
-      "BARDUSDT",
-      "LUNAUSDT",
-      "VVVUSDT"
+      "ALLOUSDT",
+      "AEONUSDT",
+      "ARXUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "RIVERUSDT",
+      "STRKUSDT",
+      "ALGOUSDT",
+      "INITUSDT",
       "PROSUSDT",
-      "BARDUSDT",
-      "LUNAUSDT",
-      "VVVUSDT"
+      "ALLOUSDT",
+      "AEONUSDT",
+      "ARXUSDT"
     ]
   },
   "signals": {
