@@ -2,62 +2,122 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "急跌",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-21T10:31:09+08:00",
+    "last_scan_at": "2026-12-21T17:25:19+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 3,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "BIGTIMEUSDT",
       "INITUSDT",
-      "PROSUSDT"
+      "TRUSTUSDT",
+      "SNXXUSDT",
+      "JELLYJELLYUSDT",
+      "KORUUSDT",
+      "PROSUSDT",
+      "ZKUSDT",
+      "LIGHTUSDT"
     ],
     "alt_watchlist": [
-      {
-        "symbol": "BIGTIMEUSDT",
-        "actual_symbol": "BIGTIMEUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 6.7011579206701075,
-        "volume_ccy": 412388840.0,
-        "trend_score": 5
-      },
       {
         "symbol": "INITUSDT",
         "actual_symbol": "INITUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 12.753375369598515,
-        "volume_ccy": 259606780.0,
-        "trend_score": 4
+        "side_score": 7,
+        "change_pct": 10.238456965453475,
+        "volume_ccy": 220047300.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "TRUSTUSDT",
+        "actual_symbol": "TRUSTUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 10.107974502406678,
+        "volume_ccy": 34743530.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "SNXXUSDT",
+        "actual_symbol": "SNXXUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 4.531630170316285,
+        "volume_ccy": 794385.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "JELLYJELLYUSDT",
+        "actual_symbol": "JELLYJELLYUSDT",
+        "side": "short",
+        "side_score": 5,
+        "change_pct": 12.526997840172784,
+        "volume_ccy": 1088855000.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "KORUUSDT",
+        "actual_symbol": "KORUUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 6.700791065611905,
+        "volume_ccy": 5435036.79,
+        "trend_score": 5
       },
       {
         "symbol": "PROSUSDT",
         "actual_symbol": "PROSUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 11.830508474576286,
-        "volume_ccy": 8273609.0,
+        "change_pct": 5.70735650767987,
+        "volume_ccy": 8485470.0,
         "trend_score": 4
+      },
+      {
+        "symbol": "ZKUSDT",
+        "actual_symbol": "ZKUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 5.434607321399782,
+        "volume_ccy": 901665390.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "LIGHTUSDT",
+        "actual_symbol": "LIGHTUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 13.995771670190283,
+        "volume_ccy": 7144133.0,
+        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-21T10:31:09+08:00",
-    "alt_watchlist_count": 3,
+    "alt_watchlist_at": "2026-12-21T17:25:19+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "BIGTIMEUSDT",
       "INITUSDT",
-      "PROSUSDT"
+      "TRUSTUSDT",
+      "SNXXUSDT",
+      "JELLYJELLYUSDT",
+      "KORUUSDT",
+      "PROSUSDT",
+      "ZKUSDT",
+      "LIGHTUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "BIGTIMEUSDT",
       "INITUSDT",
-      "PROSUSDT"
+      "TRUSTUSDT",
+      "SNXXUSDT",
+      "JELLYJELLYUSDT",
+      "KORUUSDT",
+      "PROSUSDT",
+      "ZKUSDT",
+      "LIGHTUSDT"
     ]
   },
   "signals": {
