@@ -8,116 +8,68 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-21T17:25:19+08:00",
+    "last_scan_at": "2026-12-22T03:19:47+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 4,
     "last_okx_discovery_symbols": [
-      "INITUSDT",
-      "TRUSTUSDT",
-      "SNXXUSDT",
       "JELLYJELLYUSDT",
-      "KORUUSDT",
-      "PROSUSDT",
-      "ZKUSDT",
-      "LIGHTUSDT"
+      "EDGEUSDT",
+      "XDPUSDT",
+      "SAPIENUSDT"
     ],
     "alt_watchlist": [
-      {
-        "symbol": "INITUSDT",
-        "actual_symbol": "INITUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 10.238456965453475,
-        "volume_ccy": 220047300.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "TRUSTUSDT",
-        "actual_symbol": "TRUSTUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 10.107974502406678,
-        "volume_ccy": 34743530.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "SNXXUSDT",
-        "actual_symbol": "SNXXUSDT",
-        "side": "long",
-        "side_score": 6,
-        "change_pct": 4.531630170316285,
-        "volume_ccy": 794385.0,
-        "trend_score": 6
-      },
       {
         "symbol": "JELLYJELLYUSDT",
         "actual_symbol": "JELLYJELLYUSDT",
         "side": "short",
+        "side_score": 6,
+        "change_pct": 5.677816901408448,
+        "volume_ccy": 877476400.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "EDGEUSDT",
+        "actual_symbol": "EDGEUSDT",
+        "side": "long",
         "side_score": 5,
-        "change_pct": 12.526997840172784,
-        "volume_ccy": 1088855000.0,
+        "change_pct": 6.886517943743947,
+        "volume_ccy": 12631650.0,
         "trend_score": 5
       },
       {
-        "symbol": "KORUUSDT",
-        "actual_symbol": "KORUUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 6.700791065611905,
-        "volume_ccy": 5435036.79,
-        "trend_score": 5
-      },
-      {
-        "symbol": "PROSUSDT",
-        "actual_symbol": "PROSUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 5.70735650767987,
-        "volume_ccy": 8485470.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "ZKUSDT",
-        "actual_symbol": "ZKUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 5.434607321399782,
-        "volume_ccy": 901665390.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "LIGHTUSDT",
-        "actual_symbol": "LIGHTUSDT",
+        "symbol": "XDPUSDT",
+        "actual_symbol": "XDPUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 13.995771670190283,
-        "volume_ccy": 7144133.0,
+        "change_pct": 19.097408400357462,
+        "volume_ccy": 913465100.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "SAPIENUSDT",
+        "actual_symbol": "SAPIENUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 6.270010672358587,
+        "volume_ccy": 58789920.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-21T17:25:19+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-22T03:19:47+08:00",
+    "alt_watchlist_count": 4,
     "alt_watchlist_symbols": [
-      "INITUSDT",
-      "TRUSTUSDT",
-      "SNXXUSDT",
       "JELLYJELLYUSDT",
-      "KORUUSDT",
-      "PROSUSDT",
-      "ZKUSDT",
-      "LIGHTUSDT"
+      "EDGEUSDT",
+      "XDPUSDT",
+      "SAPIENUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "INITUSDT",
-      "TRUSTUSDT",
-      "SNXXUSDT",
       "JELLYJELLYUSDT",
-      "KORUUSDT",
-      "PROSUSDT",
-      "ZKUSDT",
-      "LIGHTUSDT"
+      "EDGEUSDT",
+      "XDPUSDT",
+      "SAPIENUSDT"
     ]
   },
   "signals": {
