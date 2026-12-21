@@ -8,31 +8,31 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-21T07:32:31+08:00",
+    "last_scan_at": "2026-12-21T10:31:09+08:00",
     "last_candidates": 0,
     "last_okx_discovery_count": 3,
     "last_okx_discovery_symbols": [
-      "XDPUSDT",
+      "BIGTIMEUSDT",
       "INITUSDT",
       "PROSUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "XDPUSDT",
-        "actual_symbol": "XDPUSDT",
+        "symbol": "BIGTIMEUSDT",
+        "actual_symbol": "BIGTIMEUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 15.60980261275865,
-        "volume_ccy": 143401200.0,
-        "trend_score": 4
+        "side_score": 5,
+        "change_pct": 6.7011579206701075,
+        "volume_ccy": 412388840.0,
+        "trend_score": 5
       },
       {
         "symbol": "INITUSDT",
         "actual_symbol": "INITUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 14.580025977774568,
-        "volume_ccy": 298318670.0,
+        "change_pct": 12.753375369598515,
+        "volume_ccy": 259606780.0,
         "trend_score": 4
       },
       {
@@ -40,22 +40,22 @@
         "actual_symbol": "PROSUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 10.804521276595736,
-        "volume_ccy": 8113030.0,
+        "change_pct": 11.830508474576286,
+        "volume_ccy": 8273609.0,
         "trend_score": 4
       }
     ],
-    "alt_watchlist_at": "2026-12-21T07:32:31+08:00",
+    "alt_watchlist_at": "2026-12-21T10:31:09+08:00",
     "alt_watchlist_count": 3,
     "alt_watchlist_symbols": [
-      "XDPUSDT",
+      "BIGTIMEUSDT",
       "INITUSDT",
       "PROSUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "XDPUSDT",
+      "BIGTIMEUSDT",
       "INITUSDT",
       "PROSUSDT"
     ]
