@@ -2,74 +2,110 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "急跌",
+    "last_market_state": "震荡",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-22T03:19:47+08:00",
+    "last_scan_at": "2026-12-22T09:46:39+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 4,
+    "last_okx_discovery_count": 7,
     "last_okx_discovery_symbols": [
-      "JELLYJELLYUSDT",
-      "EDGEUSDT",
-      "XDPUSDT",
-      "SAPIENUSDT"
+      "GPSUSDT",
+      "UPUSDT",
+      "CAPUSDT",
+      "SAPIENUSDT",
+      "OLUSDT",
+      "NOTUSDT",
+      "FUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "JELLYJELLYUSDT",
-        "actual_symbol": "JELLYJELLYUSDT",
+        "symbol": "GPSUSDT",
+        "actual_symbol": "GPSUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 5.055339515405321,
+        "volume_ccy": 81171950.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "UPUSDT",
+        "actual_symbol": "UPUSDT",
         "side": "short",
-        "side_score": 6,
-        "change_pct": 5.677816901408448,
-        "volume_ccy": 877476400.0,
-        "trend_score": 6
+        "side_score": 4,
+        "change_pct": 4.775280898876405,
+        "volume_ccy": 26555380.0,
+        "trend_score": 4
       },
       {
-        "symbol": "EDGEUSDT",
-        "actual_symbol": "EDGEUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 6.886517943743947,
-        "volume_ccy": 12631650.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "XDPUSDT",
-        "actual_symbol": "XDPUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 19.097408400357462,
-        "volume_ccy": 913465100.0,
-        "trend_score": 3
+        "symbol": "CAPUSDT",
+        "actual_symbol": "CAPUSDT",
+        "side": "short",
+        "side_score": 4,
+        "change_pct": 4.3435556040598025,
+        "volume_ccy": 25893100.0,
+        "trend_score": 4
       },
       {
         "symbol": "SAPIENUSDT",
         "actual_symbol": "SAPIENUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 6.270010672358587,
-        "volume_ccy": 58789920.0,
+        "change_pct": 11.479090653943295,
+        "volume_ccy": 59202550.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "OLUSDT",
+        "actual_symbol": "OLUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 5.054151624548747,
+        "volume_ccy": 778974100.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "NOTUSDT",
+        "actual_symbol": "NOTUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 4.799697656840529,
+        "volume_ccy": 16138702900.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "FUSDT",
+        "actual_symbol": "FUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 4.284103720405869,
+        "volume_ccy": 323634500.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-22T03:19:47+08:00",
-    "alt_watchlist_count": 4,
+    "alt_watchlist_at": "2026-12-22T09:46:39+08:00",
+    "alt_watchlist_count": 7,
     "alt_watchlist_symbols": [
-      "JELLYJELLYUSDT",
-      "EDGEUSDT",
-      "XDPUSDT",
-      "SAPIENUSDT"
+      "GPSUSDT",
+      "UPUSDT",
+      "CAPUSDT",
+      "SAPIENUSDT",
+      "OLUSDT",
+      "NOTUSDT",
+      "FUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "JELLYJELLYUSDT",
-      "EDGEUSDT",
-      "XDPUSDT",
-      "SAPIENUSDT"
+      "GPSUSDT",
+      "UPUSDT",
+      "CAPUSDT",
+      "SAPIENUSDT",
+      "OLUSDT",
+      "NOTUSDT",
+      "FUSDT"
     ]
   },
   "signals": {
