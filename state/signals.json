@@ -8,116 +8,116 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-23T22:36:30+08:00",
-    "last_candidates": 0,
+    "last_scan_at": "2026-12-24T04:16:48+08:00",
+    "last_candidates": 1,
     "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "ZILUSDT",
+      "ANTHROPICUSDT",
+      "ENAUSDT",
       "WETUSDT",
       "RIVERUSDT",
-      "MMTUSDT",
-      "AEONUSDT",
-      "USARUSDT",
-      "HOMEUSDT",
-      "MONUSDT"
+      "MINIMAXUSDT",
+      "PUMPUSDT",
+      "ZILUSDT",
+      "MMTUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "ZILUSDT",
-        "actual_symbol": "ZILUSDT",
+        "symbol": "ANTHROPICUSDT",
+        "actual_symbol": "ANTHROPICUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 10.616201246249707,
-        "volume_ccy": 888767500.0,
-        "trend_score": 7
+        "side_score": 6,
+        "change_pct": 11.578176492127426,
+        "volume_ccy": 4805591.489,
+        "trend_score": 6
+      },
+      {
+        "symbol": "ENAUSDT",
+        "actual_symbol": "ENAUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 10.077519379844963,
+        "volume_ccy": 454835280.0,
+        "trend_score": 6
       },
       {
         "symbol": "WETUSDT",
         "actual_symbol": "WETUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 7.177033492822965,
-        "volume_ccy": 33848120.0,
-        "trend_score": 7
+        "side_score": 6,
+        "change_pct": 9.581726490655603,
+        "volume_ccy": 36063310.0,
+        "trend_score": 6
       },
       {
         "symbol": "RIVERUSDT",
         "actual_symbol": "RIVERUSDT",
         "side": "long",
-        "side_score": 6,
-        "change_pct": 19.274353876739557,
-        "volume_ccy": 68396422.5,
-        "trend_score": 6
+        "side_score": 5,
+        "change_pct": 16.180575608817033,
+        "volume_ccy": 85900122.2,
+        "trend_score": 5
+      },
+      {
+        "symbol": "MINIMAXUSDT",
+        "actual_symbol": "MINIMAXUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 12.425621281064043,
+        "volume_ccy": 1266146.5,
+        "trend_score": 5
+      },
+      {
+        "symbol": "PUMPUSDT",
+        "actual_symbol": "PUMPUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 11.084718923198727,
+        "volume_ccy": 21300186000.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "ZILUSDT",
+        "actual_symbol": "ZILUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 9.537767756482525,
+        "volume_ccy": 1343672500.0,
+        "trend_score": 5
       },
       {
         "symbol": "MMTUSDT",
         "actual_symbol": "MMTUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 10.01506024096386,
-        "volume_ccy": 102869470.0,
+        "change_pct": 9.32835820895521,
+        "volume_ccy": 92074650.0,
         "trend_score": 5
-      },
-      {
-        "symbol": "AEONUSDT",
-        "actual_symbol": "AEONUSDT",
-        "side": "short",
-        "side_score": 5,
-        "change_pct": 7.493956486704273,
-        "volume_ccy": 160608070.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "USARUSDT",
-        "actual_symbol": "USARUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 13.776856388993588,
-        "volume_ccy": 896863.6,
-        "trend_score": 4
-      },
-      {
-        "symbol": "HOMEUSDT",
-        "actual_symbol": "HOMEUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 27.724228067309276,
-        "volume_ccy": 19014486700.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "MONUSDT",
-        "actual_symbol": "MONUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 14.840893703452954,
-        "volume_ccy": 1273655420.0,
-        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-23T22:36:30+08:00",
+    "alt_watchlist_at": "2026-12-24T04:16:48+08:00",
     "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "ZILUSDT",
+      "ANTHROPICUSDT",
+      "ENAUSDT",
       "WETUSDT",
       "RIVERUSDT",
-      "MMTUSDT",
-      "AEONUSDT",
-      "USARUSDT",
-      "HOMEUSDT",
-      "MONUSDT"
+      "MINIMAXUSDT",
+      "PUMPUSDT",
+      "ZILUSDT",
+      "MMTUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "ZILUSDT",
+      "ANTHROPICUSDT",
+      "ENAUSDT",
       "WETUSDT",
       "RIVERUSDT",
-      "MMTUSDT",
-      "AEONUSDT",
-      "USARUSDT",
-      "HOMEUSDT",
-      "MONUSDT"
+      "MINIMAXUSDT",
+      "PUMPUSDT",
+      "ZILUSDT",
+      "MMTUSDT"
     ]
   },
   "signals": {
