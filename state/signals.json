@@ -2,86 +2,122 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "强",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-25T03:46:28+08:00",
+    "last_scan_at": "2026-12-25T07:52:02+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 5,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "INITUSDT",
-      "MMTUSDT",
+      "CRMLUSDT",
+      "ZECUSDT",
+      "LITUSDT",
+      "USARUSDT",
       "OUSDT",
-      "MSTUUSDT",
-      "METUSDT"
+      "INITUSDT",
+      "AEVOUSDT",
+      "PUMPUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "INITUSDT",
-        "actual_symbol": "INITUSDT",
+        "symbol": "CRMLUSDT",
+        "actual_symbol": "CRMLUSDT",
         "side": "long",
-        "side_score": 6,
-        "change_pct": 14.964135542913679,
-        "volume_ccy": 508595140.0,
-        "trend_score": 6
+        "side_score": 7,
+        "change_pct": 14.043355325164939,
+        "volume_ccy": 1761030.0,
+        "trend_score": 7
       },
       {
-        "symbol": "MMTUSDT",
-        "actual_symbol": "MMTUSDT",
+        "symbol": "ZECUSDT",
+        "actual_symbol": "ZECUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 13.46040809471829,
+        "volume_ccy": 2345897.05,
+        "trend_score": 7
+      },
+      {
+        "symbol": "LITUSDT",
+        "actual_symbol": "LITUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 12.88448095071652,
+        "volume_ccy": 7951959.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "USARUSDT",
+        "actual_symbol": "USARUSDT",
         "side": "long",
         "side_score": 6,
-        "change_pct": 8.265027322404372,
-        "volume_ccy": 97278520.0,
+        "change_pct": 18.13256275961713,
+        "volume_ccy": 3015810.5,
         "trend_score": 6
       },
       {
         "symbol": "OUSDT",
         "actual_symbol": "OUSDT",
         "side": "short",
-        "side_score": 4,
-        "change_pct": 20.30338389731622,
-        "volume_ccy": 125612870.0,
-        "trend_score": 4
+        "side_score": 6,
+        "change_pct": 10.407725321888412,
+        "volume_ccy": 117189650.0,
+        "trend_score": 6
       },
       {
-        "symbol": "MSTUUSDT",
-        "actual_symbol": "MSTUUSDT",
+        "symbol": "INITUSDT",
+        "actual_symbol": "INITUSDT",
         "side": "long",
-        "side_score": 3,
-        "change_pct": 10.827374872318698,
-        "volume_ccy": 668171.0,
-        "trend_score": 3
+        "side_score": 6,
+        "change_pct": 9.017639202321197,
+        "volume_ccy": 542776610.0,
+        "trend_score": 6
       },
       {
-        "symbol": "METUSDT",
-        "actual_symbol": "METUSDT",
+        "symbol": "AEVOUSDT",
+        "actual_symbol": "AEVOUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 7.826086956521746,
+        "volume_ccy": 44032537.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "PUMPUSDT",
+        "actual_symbol": "PUMPUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 7.997399219765934,
-        "volume_ccy": 8053476.0,
+        "change_pct": 13.819095477386947,
+        "volume_ccy": 33069705000.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-25T03:46:28+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2026-12-25T07:52:02+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "INITUSDT",
-      "MMTUSDT",
+      "CRMLUSDT",
+      "ZECUSDT",
+      "LITUSDT",
+      "USARUSDT",
       "OUSDT",
-      "MSTUUSDT",
-      "METUSDT"
+      "INITUSDT",
+      "AEVOUSDT",
+      "PUMPUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "INITUSDT",
-      "MMTUSDT",
+      "CRMLUSDT",
+      "ZECUSDT",
+      "LITUSDT",
+      "USARUSDT",
       "OUSDT",
-      "MSTUUSDT",
-      "METUSDT"
+      "INITUSDT",
+      "AEVOUSDT",
+      "PUMPUSDT"
     ]
   },
   "signals": {
