@@ -2,41 +2,60 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "强",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-24T08:20:52+08:00",
-    "last_candidates": 1,
-    "last_okx_discovery_count": 7,
+    "last_scan_at": "2026-12-24T14:12:33+08:00",
+    "last_candidates": 0,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
       "MMTUSDT",
-      "MINIMAXUSDT",
-      "ANTHROPICUSDT",
       "RIVERUSDT",
+      "VIRTUALUSDT",
+      "INITUSDT",
+      "ANTHROPICUSDT",
+      "CYPHUSDT",
       "PUMPUSDT",
-      "LDOUSDT",
-      "PLUMEUSDT"
+      "NOTUSDT"
     ],
     "alt_watchlist": [
       {
         "symbol": "MMTUSDT",
         "actual_symbol": "MMTUSDT",
         "side": "long",
+        "side_score": 7,
+        "change_pct": 12.394366197183103,
+        "volume_ccy": 79094840.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "RIVERUSDT",
+        "actual_symbol": "RIVERUSDT",
+        "side": "long",
         "side_score": 6,
-        "change_pct": 6.227883934890306,
-        "volume_ccy": 84944290.0,
+        "change_pct": 11.180927739789318,
+        "volume_ccy": 78795329.0,
         "trend_score": 6
       },
       {
-        "symbol": "MINIMAXUSDT",
-        "actual_symbol": "MINIMAXUSDT",
+        "symbol": "VIRTUALUSDT",
+        "actual_symbol": "VIRTUALUSDT",
         "side": "long",
+        "side_score": 6,
+        "change_pct": 8.617718028266102,
+        "volume_ccy": 5335877.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "INITUSDT",
+        "actual_symbol": "INITUSDT",
+        "side": "short",
         "side_score": 5,
-        "change_pct": 11.620689655172404,
-        "volume_ccy": 1284119.7,
+        "change_pct": 15.676156583629899,
+        "volume_ccy": 634392360.0,
         "trend_score": 5
       },
       {
@@ -44,17 +63,17 @@
         "actual_symbol": "ANTHROPICUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 10.532341156267888,
-        "volume_ccy": 4873450.455,
+        "change_pct": 12.677492172140099,
+        "volume_ccy": 4906221.145,
         "trend_score": 5
       },
       {
-        "symbol": "RIVERUSDT",
-        "actual_symbol": "RIVERUSDT",
+        "symbol": "CYPHUSDT",
+        "actual_symbol": "CYPHUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 9.58408679927666,
-        "volume_ccy": 81516400.2,
+        "change_pct": 12.218754064247632,
+        "volume_ccy": 538396.0,
         "trend_score": 5
       },
       {
@@ -62,50 +81,43 @@
         "actual_symbol": "PUMPUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 6.1349693251533735,
-        "volume_ccy": 17276195000.0,
+        "change_pct": 11.593625498007968,
+        "volume_ccy": 15142541000.0,
         "trend_score": 5
       },
       {
-        "symbol": "LDOUSDT",
-        "actual_symbol": "LDOUSDT",
+        "symbol": "NOTUSDT",
+        "actual_symbol": "NOTUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 5.459911460895228,
-        "volume_ccy": 14068759.0,
+        "change_pct": 8.336476801207091,
+        "volume_ccy": 20038430500.0,
         "trend_score": 5
-      },
-      {
-        "symbol": "PLUMEUSDT",
-        "actual_symbol": "PLUMEUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 5.864393843022511,
-        "volume_ccy": 56571820.0,
-        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-24T08:20:52+08:00",
-    "alt_watchlist_count": 7,
+    "alt_watchlist_at": "2026-12-24T14:12:33+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
       "MMTUSDT",
-      "MINIMAXUSDT",
-      "ANTHROPICUSDT",
       "RIVERUSDT",
+      "VIRTUALUSDT",
+      "INITUSDT",
+      "ANTHROPICUSDT",
+      "CYPHUSDT",
       "PUMPUSDT",
-      "LDOUSDT",
-      "PLUMEUSDT"
+      "NOTUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
       "MMTUSDT",
-      "MINIMAXUSDT",
-      "ANTHROPICUSDT",
       "RIVERUSDT",
+      "VIRTUALUSDT",
+      "INITUSDT",
+      "ANTHROPICUSDT",
+      "CYPHUSDT",
       "PUMPUSDT",
-      "LDOUSDT",
-      "PLUMEUSDT"
+      "NOTUSDT"
     ]
   },
   "signals": {
