@@ -8,44 +8,68 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-27T03:34:26+08:00",
+    "last_scan_at": "2026-12-27T07:03:35+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 2,
+    "last_okx_discovery_count": 4,
     "last_okx_discovery_symbols": [
-      "AZTECUSDT",
-      "PIEVERSEUSDT"
+      "ZORAUSDT",
+      "RLSUSDT",
+      "PIEVERSEUSDT",
+      "CHIPUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "AZTECUSDT",
-        "actual_symbol": "AZTECUSDT",
+        "symbol": "ZORAUSDT",
+        "actual_symbol": "ZORAUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 4.730994882037187,
-        "volume_ccy": 116667000.0,
-        "trend_score": 5
+        "side_score": 7,
+        "change_pct": 5.247735748534888,
+        "volume_ccy": 175190160.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "RLSUSDT",
+        "actual_symbol": "RLSUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 19.544740973312386,
+        "volume_ccy": 3539955200.0,
+        "trend_score": 3
       },
       {
         "symbol": "PIEVERSEUSDT",
         "actual_symbol": "PIEVERSEUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 6.970297029702972,
-        "volume_ccy": 16408866.0,
+        "change_pct": 10.331708772627803,
+        "volume_ccy": 17181007.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "CHIPUSDT",
+        "actual_symbol": "CHIPUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 5.636743215031321,
+        "volume_ccy": 373864700.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-27T03:34:26+08:00",
-    "alt_watchlist_count": 2,
+    "alt_watchlist_at": "2026-12-27T07:03:35+08:00",
+    "alt_watchlist_count": 4,
     "alt_watchlist_symbols": [
-      "AZTECUSDT",
-      "PIEVERSEUSDT"
+      "ZORAUSDT",
+      "RLSUSDT",
+      "PIEVERSEUSDT",
+      "CHIPUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "AZTECUSDT",
-      "PIEVERSEUSDT"
+      "ZORAUSDT",
+      "RLSUSDT",
+      "PIEVERSEUSDT",
+      "CHIPUSDT"
     ]
   },
   "signals": {
