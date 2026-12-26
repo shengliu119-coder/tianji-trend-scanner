@@ -8,63 +8,72 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-26T06:23:37+08:00",
+    "last_scan_at": "2026-12-26T10:34:06+08:00",
     "last_candidates": 0,
     "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
       "USELESSUSDT",
-      "ARXUSDT",
+      "BTWUSDT",
+      "MOVEUSDT",
+      "MEUSDT",
       "EDGEUSDT",
-      "MAGICUSDT",
-      "LITUSDT",
+      "DGAIUSDT",
       "INITUSDT",
-      "CAPUSDT",
-      "CNPYUSDT"
+      "CAPUSDT"
     ],
     "alt_watchlist": [
       {
         "symbol": "USELESSUSDT",
         "actual_symbol": "USELESSUSDT",
         "side": "long",
-        "side_score": 7,
-        "change_pct": 13.888649115235225,
-        "volume_ccy": 104496620.0,
-        "trend_score": 7
+        "side_score": 6,
+        "change_pct": 11.078274085957956,
+        "volume_ccy": 126030000.0,
+        "trend_score": 6
       },
       {
-        "symbol": "ARXUSDT",
-        "actual_symbol": "ARXUSDT",
-        "side": "long",
+        "symbol": "BTWUSDT",
+        "actual_symbol": "BTWUSDT",
+        "side": "short",
         "side_score": 6,
-        "change_pct": 7.375381485249244,
-        "volume_ccy": 2193190.0,
+        "change_pct": 7.8361422069135305,
+        "volume_ccy": 138662854.0,
         "trend_score": 6
+      },
+      {
+        "symbol": "MOVEUSDT",
+        "actual_symbol": "MOVEUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 21.56001098599286,
+        "volume_ccy": 1234511760.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "MEUSDT",
+        "actual_symbol": "MEUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 10.487804878048788,
+        "volume_ccy": 65950846.0,
+        "trend_score": 5
       },
       {
         "symbol": "EDGEUSDT",
         "actual_symbol": "EDGEUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 9.460737937559124,
-        "volume_ccy": 8770610.0,
+        "change_pct": 7.855126999059263,
+        "volume_ccy": 9142650.0,
         "trend_score": 5
       },
       {
-        "symbol": "MAGICUSDT",
-        "actual_symbol": "MAGICUSDT",
-        "side": "long",
+        "symbol": "DGAIUSDT",
+        "actual_symbol": "DGAIUSDT",
+        "side": "short",
         "side_score": 5,
-        "change_pct": 8.664111689022725,
-        "volume_ccy": 42199243.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "LITUSDT",
-        "actual_symbol": "LITUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 8.101571946795652,
-        "volume_ccy": 9680250.0,
+        "change_pct": 7.04268292682927,
+        "volume_ccy": 3864220.0,
         "trend_score": 5
       },
       {
@@ -72,8 +81,8 @@
         "actual_symbol": "INITUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 7.55990261820356,
-        "volume_ccy": 320276550.0,
+        "change_pct": 5.739699588822702,
+        "volume_ccy": 281445260.0,
         "trend_score": 5
       },
       {
@@ -81,43 +90,34 @@
         "actual_symbol": "CAPUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 11.919831223628698,
-        "volume_ccy": 200624600.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "CNPYUSDT",
-        "actual_symbol": "CNPYUSDT",
-        "side": "short",
-        "side_score": 4,
-        "change_pct": 9.281906553778606,
-        "volume_ccy": 109671700.0,
+        "change_pct": 10.68264721208964,
+        "volume_ccy": 207494800.0,
         "trend_score": 4
       }
     ],
-    "alt_watchlist_at": "2026-12-26T06:23:37+08:00",
+    "alt_watchlist_at": "2026-12-26T10:34:06+08:00",
     "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
       "USELESSUSDT",
-      "ARXUSDT",
+      "BTWUSDT",
+      "MOVEUSDT",
+      "MEUSDT",
       "EDGEUSDT",
-      "MAGICUSDT",
-      "LITUSDT",
+      "DGAIUSDT",
       "INITUSDT",
-      "CAPUSDT",
-      "CNPYUSDT"
+      "CAPUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
       "USELESSUSDT",
-      "ARXUSDT",
+      "BTWUSDT",
+      "MOVEUSDT",
+      "MEUSDT",
       "EDGEUSDT",
-      "MAGICUSDT",
-      "LITUSDT",
+      "DGAIUSDT",
       "INITUSDT",
-      "CAPUSDT",
-      "CNPYUSDT"
+      "CAPUSDT"
     ]
   },
   "signals": {
