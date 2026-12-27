@@ -1,5 +1,5 @@
 # Scanner Performance
 
-Updated: 2026-12-27T17:11:46+08:00
+Updated: 2026-12-28T00:10:35+08:00
 
 Active signals: 140
