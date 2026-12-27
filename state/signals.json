@@ -8,68 +8,80 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-27T07:03:35+08:00",
-    "last_candidates": 0,
-    "last_okx_discovery_count": 4,
+    "last_scan_at": "2026-12-27T10:22:26+08:00",
+    "last_candidates": 1,
+    "last_okx_discovery_count": 5,
     "last_okx_discovery_symbols": [
-      "ZORAUSDT",
-      "RLSUSDT",
-      "PIEVERSEUSDT",
-      "CHIPUSDT"
+      "OLUSDT",
+      "BIGTIMEUSDT",
+      "SAHARAUSDT",
+      "CNPYUSDT",
+      "API3USDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "ZORAUSDT",
-        "actual_symbol": "ZORAUSDT",
+        "symbol": "OLUSDT",
+        "actual_symbol": "OLUSDT",
         "side": "long",
         "side_score": 7,
-        "change_pct": 5.247735748534888,
-        "volume_ccy": 175190160.0,
+        "change_pct": 12.190287413280483,
+        "volume_ccy": 617143600.0,
         "trend_score": 7
       },
       {
-        "symbol": "RLSUSDT",
-        "actual_symbol": "RLSUSDT",
+        "symbol": "BIGTIMEUSDT",
+        "actual_symbol": "BIGTIMEUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 32.72637795275592,
+        "volume_ccy": 1758000800.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "SAHARAUSDT",
+        "actual_symbol": "SAHARAUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 19.544740973312386,
-        "volume_ccy": 3539955200.0,
+        "change_pct": 11.746361746361751,
+        "volume_ccy": 1672748570.0,
         "trend_score": 3
       },
       {
-        "symbol": "PIEVERSEUSDT",
-        "actual_symbol": "PIEVERSEUSDT",
-        "side": "long",
+        "symbol": "CNPYUSDT",
+        "actual_symbol": "CNPYUSDT",
+        "side": "short",
         "side_score": 3,
-        "change_pct": 10.331708772627803,
-        "volume_ccy": 17181007.0,
+        "change_pct": 6.889593542807735,
+        "volume_ccy": 110108180.0,
         "trend_score": 3
       },
       {
-        "symbol": "CHIPUSDT",
-        "actual_symbol": "CHIPUSDT",
+        "symbol": "API3USDT",
+        "actual_symbol": "API3USDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 5.636743215031321,
-        "volume_ccy": 373864700.0,
+        "change_pct": 5.181695827725426,
+        "volume_ccy": 16984891.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-27T07:03:35+08:00",
-    "alt_watchlist_count": 4,
+    "alt_watchlist_at": "2026-12-27T10:22:26+08:00",
+    "alt_watchlist_count": 5,
     "alt_watchlist_symbols": [
-      "ZORAUSDT",
-      "RLSUSDT",
-      "PIEVERSEUSDT",
-      "CHIPUSDT"
+      "OLUSDT",
+      "BIGTIMEUSDT",
+      "SAHARAUSDT",
+      "CNPYUSDT",
+      "API3USDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "ZORAUSDT",
-      "RLSUSDT",
-      "PIEVERSEUSDT",
-      "CHIPUSDT"
+      "OLUSDT",
+      "BIGTIMEUSDT",
+      "SAHARAUSDT",
+      "CNPYUSDT",
+      "API3USDT"
     ]
   },
   "signals": {
