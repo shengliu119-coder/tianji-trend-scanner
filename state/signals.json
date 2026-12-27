@@ -2,86 +2,122 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "强",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-27T10:22:26+08:00",
-    "last_candidates": 1,
-    "last_okx_discovery_count": 5,
+    "last_scan_at": "2026-12-27T17:11:46+08:00",
+    "last_candidates": 0,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "OLUSDT",
-      "BIGTIMEUSDT",
-      "SAHARAUSDT",
-      "CNPYUSDT",
-      "API3USDT"
+      "INITUSDT",
+      "UNIUSDT",
+      "SENTUSDT",
+      "IRYSUSDT",
+      "ALLOUSDT",
+      "STRKUSDT",
+      "PIEVERSEUSDT",
+      "LINEAUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "OLUSDT",
-        "actual_symbol": "OLUSDT",
+        "symbol": "INITUSDT",
+        "actual_symbol": "INITUSDT",
         "side": "long",
         "side_score": 7,
-        "change_pct": 12.190287413280483,
-        "volume_ccy": 617143600.0,
+        "change_pct": 9.737262559914795,
+        "volume_ccy": 504929790.0,
         "trend_score": 7
       },
       {
-        "symbol": "BIGTIMEUSDT",
-        "actual_symbol": "BIGTIMEUSDT",
+        "symbol": "UNIUSDT",
+        "actual_symbol": "UNIUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 7.141232658630886,
+        "volume_ccy": 6318777.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "SENTUSDT",
+        "actual_symbol": "SENTUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 6.3015753938484655,
+        "volume_ccy": 60703800.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "IRYSUSDT",
+        "actual_symbol": "IRYSUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 5.641421947449767,
+        "volume_ccy": 127226700.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "ALLOUSDT",
+        "actual_symbol": "ALLOUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 5.77628000472981,
+        "volume_ccy": 17903710.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "STRKUSDT",
+        "actual_symbol": "STRKUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 5.276915536677008,
+        "volume_ccy": 3122029505.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "PIEVERSEUSDT",
+        "actual_symbol": "PIEVERSEUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 32.72637795275592,
-        "volume_ccy": 1758000800.0,
+        "change_pct": 13.321560753767628,
+        "volume_ccy": 22045653.0,
         "trend_score": 5
       },
       {
-        "symbol": "SAHARAUSDT",
-        "actual_symbol": "SAHARAUSDT",
+        "symbol": "LINEAUSDT",
+        "actual_symbol": "LINEAUSDT",
         "side": "long",
-        "side_score": 3,
-        "change_pct": 11.746361746361751,
-        "volume_ccy": 1672748570.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "CNPYUSDT",
-        "actual_symbol": "CNPYUSDT",
-        "side": "short",
-        "side_score": 3,
-        "change_pct": 6.889593542807735,
-        "volume_ccy": 110108180.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "API3USDT",
-        "actual_symbol": "API3USDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 5.181695827725426,
-        "volume_ccy": 16984891.0,
-        "trend_score": 3
+        "side_score": 5,
+        "change_pct": 4.8267326732673235,
+        "volume_ccy": 132200300.0,
+        "trend_score": 5
       }
     ],
-    "alt_watchlist_at": "2026-12-27T10:22:26+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2026-12-27T17:11:46+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "OLUSDT",
-      "BIGTIMEUSDT",
-      "SAHARAUSDT",
-      "CNPYUSDT",
-      "API3USDT"
+      "INITUSDT",
+      "UNIUSDT",
+      "SENTUSDT",
+      "IRYSUSDT",
+      "ALLOUSDT",
+      "STRKUSDT",
+      "PIEVERSEUSDT",
+      "LINEAUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "OLUSDT",
-      "BIGTIMEUSDT",
-      "SAHARAUSDT",
-      "CNPYUSDT",
-      "API3USDT"
+      "INITUSDT",
+      "UNIUSDT",
+      "SENTUSDT",
+      "IRYSUSDT",
+      "ALLOUSDT",
+      "STRKUSDT",
+      "PIEVERSEUSDT",
+      "LINEAUSDT"
     ]
   },
   "signals": {
