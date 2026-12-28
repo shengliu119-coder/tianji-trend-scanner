@@ -2,40 +2,69 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "急跌",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-28T08:19:04+08:00",
+    "last_scan_at": "2026-12-28T14:43:50+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 6,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "OLUSDT",
+      "TRUSTUSDT",
+      "CRMLUSDT",
+      "ARXUSDT",
+      "USARUSDT",
       "COREUSDT",
       "ZILUSDT",
-      "CASHCATUSDT",
-      "BIOUSDT",
-      "RIVERUSDT"
+      "OLUSDT",
+      "CASHCATUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "OLUSDT",
-        "actual_symbol": "OLUSDT",
+        "symbol": "TRUSTUSDT",
+        "actual_symbol": "TRUSTUSDT",
         "side": "long",
         "side_score": 7,
-        "change_pct": 19.491939423546633,
-        "volume_ccy": 1769887000.0,
+        "change_pct": 18.887800097991168,
+        "volume_ccy": 40466050.0,
         "trend_score": 7
+      },
+      {
+        "symbol": "CRMLUSDT",
+        "actual_symbol": "CRMLUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 8.232925309214103,
+        "volume_ccy": 511114.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "ARXUSDT",
+        "actual_symbol": "ARXUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 5.377980720446473,
+        "volume_ccy": 8018750.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "USARUSDT",
+        "actual_symbol": "USARUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 4.6028325123152625,
+        "volume_ccy": 919311.7,
+        "trend_score": 6
       },
       {
         "symbol": "COREUSDT",
         "actual_symbol": "COREUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 22.716049382716065,
-        "volume_ccy": 1498903938.0,
+        "change_pct": 18.604301398706575,
+        "volume_ccy": 1649623070.0,
         "trend_score": 5
       },
       {
@@ -43,57 +72,52 @@
         "actual_symbol": "ZILUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 5.910605763575781,
-        "volume_ccy": 3546078800.0,
+        "change_pct": 9.24199432509121,
+        "volume_ccy": 3982895300.0,
         "trend_score": 5
+      },
+      {
+        "symbol": "OLUSDT",
+        "actual_symbol": "OLUSDT",
+        "side": "long",
+        "side_score": 4,
+        "change_pct": 16.532066508313527,
+        "volume_ccy": 1188627500.0,
+        "trend_score": 4
       },
       {
         "symbol": "CASHCATUSDT",
         "actual_symbol": "CASHCATUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 5.71729957805908,
-        "volume_ccy": 188503980.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "BIOUSDT",
-        "actual_symbol": "BIOUSDT",
-        "side": "long",
         "side_score": 4,
-        "change_pct": 4.1139240506329084,
-        "volume_ccy": 198757873.0,
+        "change_pct": 5.460608586911207,
+        "volume_ccy": 218078070.0,
         "trend_score": 4
-      },
-      {
-        "symbol": "RIVERUSDT",
-        "actual_symbol": "RIVERUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 9.333664021164022,
-        "volume_ccy": 52073898.9,
-        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-28T08:19:04+08:00",
-    "alt_watchlist_count": 6,
+    "alt_watchlist_at": "2026-12-28T14:43:50+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "OLUSDT",
+      "TRUSTUSDT",
+      "CRMLUSDT",
+      "ARXUSDT",
+      "USARUSDT",
       "COREUSDT",
       "ZILUSDT",
-      "CASHCATUSDT",
-      "BIOUSDT",
-      "RIVERUSDT"
+      "OLUSDT",
+      "CASHCATUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "OLUSDT",
+      "TRUSTUSDT",
+      "CRMLUSDT",
+      "ARXUSDT",
+      "USARUSDT",
       "COREUSDT",
       "ZILUSDT",
-      "CASHCATUSDT",
-      "BIOUSDT",
-      "RIVERUSDT"
+      "OLUSDT",
+      "CASHCATUSDT"
     ]
   },
   "signals": {
