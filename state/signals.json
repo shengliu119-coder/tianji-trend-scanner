@@ -2,122 +2,122 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "急跌",
+    "last_market_state": "强",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-28T14:43:50+08:00",
+    "last_scan_at": "2026-12-29T01:18:35+08:00",
     "last_candidates": 0,
     "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "TRUSTUSDT",
       "CRMLUSDT",
-      "ARXUSDT",
-      "USARUSDT",
       "COREUSDT",
-      "ZILUSDT",
+      "VVVUSDT",
       "OLUSDT",
-      "CASHCATUSDT"
+      "XDPUSDT",
+      "HUSDT",
+      "AXISUSDT",
+      "FOGOUSDT"
     ],
     "alt_watchlist": [
-      {
-        "symbol": "TRUSTUSDT",
-        "actual_symbol": "TRUSTUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 18.887800097991168,
-        "volume_ccy": 40466050.0,
-        "trend_score": 7
-      },
       {
         "symbol": "CRMLUSDT",
         "actual_symbol": "CRMLUSDT",
         "side": "long",
-        "side_score": 6,
-        "change_pct": 8.232925309214103,
-        "volume_ccy": 511114.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "ARXUSDT",
-        "actual_symbol": "ARXUSDT",
-        "side": "long",
-        "side_score": 6,
-        "change_pct": 5.377980720446473,
-        "volume_ccy": 8018750.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "USARUSDT",
-        "actual_symbol": "USARUSDT",
-        "side": "long",
-        "side_score": 6,
-        "change_pct": 4.6028325123152625,
-        "volume_ccy": 919311.7,
-        "trend_score": 6
+        "side_score": 7,
+        "change_pct": 15.429082431094498,
+        "volume_ccy": 2271172.0,
+        "trend_score": 7
       },
       {
         "symbol": "COREUSDT",
         "actual_symbol": "COREUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 18.604301398706575,
-        "volume_ccy": 1649623070.0,
-        "trend_score": 5
+        "side_score": 7,
+        "change_pct": 13.260809694299084,
+        "volume_ccy": 2071824244.0,
+        "trend_score": 7
       },
       {
-        "symbol": "ZILUSDT",
-        "actual_symbol": "ZILUSDT",
+        "symbol": "VVVUSDT",
+        "actual_symbol": "VVVUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 9.24199432509121,
-        "volume_ccy": 3982895300.0,
-        "trend_score": 5
+        "side_score": 7,
+        "change_pct": 5.460718958320355,
+        "volume_ccy": 758814.4,
+        "trend_score": 7
       },
       {
         "symbol": "OLUSDT",
         "actual_symbol": "OLUSDT",
         "side": "long",
+        "side_score": 5,
+        "change_pct": 11.36659436008675,
+        "volume_ccy": 1389887800.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "XDPUSDT",
+        "actual_symbol": "XDPUSDT",
+        "side": "short",
         "side_score": 4,
-        "change_pct": 16.532066508313527,
-        "volume_ccy": 1188627500.0,
+        "change_pct": 7.448004496908381,
+        "volume_ccy": 336019900.0,
         "trend_score": 4
       },
       {
-        "symbol": "CASHCATUSDT",
-        "actual_symbol": "CASHCATUSDT",
+        "symbol": "HUSDT",
+        "actual_symbol": "HUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 5.460608586911207,
-        "volume_ccy": 218078070.0,
-        "trend_score": 4
+        "side_score": 3,
+        "change_pct": 31.3151364764268,
+        "volume_ccy": 2733987590.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "AXISUSDT",
+        "actual_symbol": "AXISUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 8.119472234304762,
+        "volume_ccy": 91999570.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "FOGOUSDT",
+        "actual_symbol": "FOGOUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 8.079142621599338,
+        "volume_ccy": 1309594440.0,
+        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-28T14:43:50+08:00",
+    "alt_watchlist_at": "2026-12-29T01:18:35+08:00",
     "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "TRUSTUSDT",
       "CRMLUSDT",
-      "ARXUSDT",
-      "USARUSDT",
       "COREUSDT",
-      "ZILUSDT",
+      "VVVUSDT",
       "OLUSDT",
-      "CASHCATUSDT"
+      "XDPUSDT",
+      "HUSDT",
+      "AXISUSDT",
+      "FOGOUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "TRUSTUSDT",
       "CRMLUSDT",
-      "ARXUSDT",
-      "USARUSDT",
       "COREUSDT",
-      "ZILUSDT",
+      "VVVUSDT",
       "OLUSDT",
-      "CASHCATUSDT"
+      "XDPUSDT",
+      "HUSDT",
+      "AXISUSDT",
+      "FOGOUSDT"
     ]
   },
   "signals": {
