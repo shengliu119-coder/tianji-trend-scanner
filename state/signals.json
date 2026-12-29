@@ -2,86 +2,122 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "急跌",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-29T16:22:01+08:00",
+    "last_scan_at": "2026-12-30T00:46:11+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 5,
+    "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "MMTUSDT",
-      "FOGOUSDT",
-      "SOXLUSDT",
-      "SNXXUSDT",
-      "AEVOUSDT"
+      "CHIPUSDT",
+      "ALGOUSDT",
+      "STRKUSDT",
+      "CRMLUSDT",
+      "RIVERUSDT",
+      "METISUSDT",
+      "ZECUSDT",
+      "PIEVERSEUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "MMTUSDT",
-        "actual_symbol": "MMTUSDT",
+        "symbol": "CHIPUSDT",
+        "actual_symbol": "CHIPUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 8.828250401284121,
+        "volume_ccy": 167512900.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "ALGOUSDT",
+        "actual_symbol": "ALGOUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 8.121235671264806,
+        "volume_ccy": 100078160.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "STRKUSDT",
+        "actual_symbol": "STRKUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 10.439970171513806,
-        "volume_ccy": 53837130.0,
+        "change_pct": 7.852828116419554,
+        "volume_ccy": 3114133562.0,
         "trend_score": 5
       },
       {
-        "symbol": "FOGOUSDT",
-        "actual_symbol": "FOGOUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 15.849387040280206,
-        "volume_ccy": 3287133490.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "SOXLUSDT",
-        "actual_symbol": "SOXLUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 12.268388545760821,
-        "volume_ccy": 18808129.57,
-        "trend_score": 4
-      },
-      {
-        "symbol": "SNXXUSDT",
-        "actual_symbol": "SNXXUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 11.50077359463641,
-        "volume_ccy": 2115588.8,
-        "trend_score": 4
-      },
-      {
-        "symbol": "AEVOUSDT",
-        "actual_symbol": "AEVOUSDT",
+        "symbol": "CRMLUSDT",
+        "actual_symbol": "CRMLUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 12.500000000000004,
-        "volume_ccy": 266247396.0,
+        "change_pct": 19.84990087793827,
+        "volume_ccy": 3845072.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "RIVERUSDT",
+        "actual_symbol": "RIVERUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 12.220597451430958,
+        "volume_ccy": 56922181.6,
+        "trend_score": 3
+      },
+      {
+        "symbol": "METISUSDT",
+        "actual_symbol": "METISUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 10.532837670384133,
+        "volume_ccy": 900821.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "ZECUSDT",
+        "actual_symbol": "ZECUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 10.419731169160531,
+        "volume_ccy": 1597732.28,
+        "trend_score": 3
+      },
+      {
+        "symbol": "PIEVERSEUSDT",
+        "actual_symbol": "PIEVERSEUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 7.762678745892189,
+        "volume_ccy": 9353774.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-29T16:22:00+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2026-12-30T00:46:11+08:00",
+    "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "MMTUSDT",
-      "FOGOUSDT",
-      "SOXLUSDT",
-      "SNXXUSDT",
-      "AEVOUSDT"
+      "CHIPUSDT",
+      "ALGOUSDT",
+      "STRKUSDT",
+      "CRMLUSDT",
+      "RIVERUSDT",
+      "METISUSDT",
+      "ZECUSDT",
+      "PIEVERSEUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "MMTUSDT",
-      "FOGOUSDT",
-      "SOXLUSDT",
-      "SNXXUSDT",
-      "AEVOUSDT"
+      "CHIPUSDT",
+      "ALGOUSDT",
+      "STRKUSDT",
+      "CRMLUSDT",
+      "RIVERUSDT",
+      "METISUSDT",
+      "ZECUSDT",
+      "PIEVERSEUSDT"
     ]
   },
   "signals": {
