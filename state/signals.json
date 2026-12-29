@@ -8,63 +8,72 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-29T01:18:35+08:00",
+    "last_scan_at": "2026-12-29T09:11:55+08:00",
     "last_candidates": 0,
     "last_okx_discovery_count": 8,
     "last_okx_discovery_symbols": [
-      "CRMLUSDT",
-      "COREUSDT",
-      "VVVUSDT",
-      "OLUSDT",
+      "FOGOUSDT",
+      "DNAUSDT",
       "XDPUSDT",
+      "ALGOUSDT",
+      "BARDUSDT",
+      "AKEUSDT",
       "HUSDT",
-      "AXISUSDT",
-      "FOGOUSDT"
+      "AXISUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "CRMLUSDT",
-        "actual_symbol": "CRMLUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 15.429082431094498,
-        "volume_ccy": 2271172.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "COREUSDT",
-        "actual_symbol": "COREUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 13.260809694299084,
-        "volume_ccy": 2071824244.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "VVVUSDT",
-        "actual_symbol": "VVVUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 5.460718958320355,
-        "volume_ccy": 758814.4,
-        "trend_score": 7
-      },
-      {
-        "symbol": "OLUSDT",
-        "actual_symbol": "OLUSDT",
+        "symbol": "FOGOUSDT",
+        "actual_symbol": "FOGOUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 11.36659436008675,
-        "volume_ccy": 1389887800.0,
+        "change_pct": 18.251273344651946,
+        "volume_ccy": 2723687640.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "DNAUSDT",
+        "actual_symbol": "DNAUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 8.020989505247387,
+        "volume_ccy": 11668660.0,
         "trend_score": 5
       },
       {
         "symbol": "XDPUSDT",
         "actual_symbol": "XDPUSDT",
         "side": "short",
+        "side_score": 5,
+        "change_pct": 5.691588785046731,
+        "volume_ccy": 317389900.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "ALGOUSDT",
+        "actual_symbol": "ALGOUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 5.229330996202161,
+        "volume_ccy": 86631810.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "BARDUSDT",
+        "actual_symbol": "BARDUSDT",
+        "side": "long",
         "side_score": 4,
-        "change_pct": 7.448004496908381,
-        "volume_ccy": 336019900.0,
+        "change_pct": 10.327125119388736,
+        "volume_ccy": 45973487.0,
+        "trend_score": 4
+      },
+      {
+        "symbol": "AKEUSDT",
+        "actual_symbol": "AKEUSDT",
+        "side": "short",
+        "side_score": 4,
+        "change_pct": 4.836895388076486,
+        "volume_ccy": 18114091300.0,
         "trend_score": 4
       },
       {
@@ -72,8 +81,8 @@
         "actual_symbol": "HUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 31.3151364764268,
-        "volume_ccy": 2733987590.0,
+        "change_pct": 18.29329329329329,
+        "volume_ccy": 4121270750.0,
         "trend_score": 3
       },
       {
@@ -81,43 +90,34 @@
         "actual_symbol": "AXISUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 8.119472234304762,
-        "volume_ccy": 91999570.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "FOGOUSDT",
-        "actual_symbol": "FOGOUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 8.079142621599338,
-        "volume_ccy": 1309594440.0,
+        "change_pct": 12.122088818168667,
+        "volume_ccy": 89079270.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-29T01:18:35+08:00",
+    "alt_watchlist_at": "2026-12-29T09:11:55+08:00",
     "alt_watchlist_count": 8,
     "alt_watchlist_symbols": [
-      "CRMLUSDT",
-      "COREUSDT",
-      "VVVUSDT",
-      "OLUSDT",
+      "FOGOUSDT",
+      "DNAUSDT",
       "XDPUSDT",
+      "ALGOUSDT",
+      "BARDUSDT",
+      "AKEUSDT",
       "HUSDT",
-      "AXISUSDT",
-      "FOGOUSDT"
+      "AXISUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "CRMLUSDT",
-      "COREUSDT",
-      "VVVUSDT",
-      "OLUSDT",
+      "FOGOUSDT",
+      "DNAUSDT",
       "XDPUSDT",
+      "ALGOUSDT",
+      "BARDUSDT",
+      "AKEUSDT",
       "HUSDT",
-      "AXISUSDT",
-      "FOGOUSDT"
+      "AXISUSDT"
     ]
   },
   "signals": {
