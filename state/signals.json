@@ -8,80 +8,104 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-30T18:11:36+08:00",
+    "last_scan_at": "2026-12-31T01:45:09+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 5,
+    "last_okx_discovery_count": 7,
     "last_okx_discovery_symbols": [
-      "BEATUSDT",
-      "STRKUSDT",
       "MAGICUSDT",
-      "BANDUSDT",
-      "ACUUSDT"
+      "CNPYUSDT",
+      "YBUSDT",
+      "KGENUSDT",
+      "CYPHUSDT",
+      "BEATUSDT",
+      "POPCATUSDT"
     ],
     "alt_watchlist": [
-      {
-        "symbol": "BEATUSDT",
-        "actual_symbol": "BEATUSDT",
-        "side": "long",
-        "side_score": 6,
-        "change_pct": 13.529545973077795,
-        "volume_ccy": 110308144.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "STRKUSDT",
-        "actual_symbol": "STRKUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 18.23529411764707,
-        "volume_ccy": 4683162554.0,
-        "trend_score": 5
-      },
       {
         "symbol": "MAGICUSDT",
         "actual_symbol": "MAGICUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 13.980028530670477,
-        "volume_ccy": 46849058.0,
+        "change_pct": 23.886986301369852,
+        "volume_ccy": 144532323.0,
         "trend_score": 5
       },
       {
-        "symbol": "BANDUSDT",
-        "actual_symbol": "BANDUSDT",
-        "side": "long",
-        "side_score": 5,
-        "change_pct": 10.892710892710888,
-        "volume_ccy": 7585413.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "ACUUSDT",
-        "actual_symbol": "ACUUSDT",
+        "symbol": "CNPYUSDT",
+        "actual_symbol": "CNPYUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 24.177718832891262,
-        "volume_ccy": 40744190.0,
+        "change_pct": 21.06909297696901,
+        "volume_ccy": 39867480.0,
         "trend_score": 4
+      },
+      {
+        "symbol": "YBUSDT",
+        "actual_symbol": "YBUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 38.0597014925373,
+        "volume_ccy": 380349292.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "KGENUSDT",
+        "actual_symbol": "KGENUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 32.009607686148925,
+        "volume_ccy": 81586740.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "CYPHUSDT",
+        "actual_symbol": "CYPHUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 28.319411033028373,
+        "volume_ccy": 385916.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "BEATUSDT",
+        "actual_symbol": "BEATUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 25.774615561165948,
+        "volume_ccy": 166841342.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "POPCATUSDT",
+        "actual_symbol": "POPCATUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 10.121633362293668,
+        "volume_ccy": 32908580.0,
+        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-30T18:11:36+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2026-12-31T01:45:09+08:00",
+    "alt_watchlist_count": 7,
     "alt_watchlist_symbols": [
-      "BEATUSDT",
-      "STRKUSDT",
       "MAGICUSDT",
-      "BANDUSDT",
-      "ACUUSDT"
+      "CNPYUSDT",
+      "YBUSDT",
+      "KGENUSDT",
+      "CYPHUSDT",
+      "BEATUSDT",
+      "POPCATUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "BEATUSDT",
-      "STRKUSDT",
       "MAGICUSDT",
-      "BANDUSDT",
-      "ACUUSDT"
+      "CNPYUSDT",
+      "YBUSDT",
+      "KGENUSDT",
+      "CYPHUSDT",
+      "BEATUSDT",
+      "POPCATUSDT"
     ]
   },
   "signals": {
