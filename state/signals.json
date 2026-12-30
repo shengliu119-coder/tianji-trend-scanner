@@ -2,122 +2,86 @@
   "meta": {
     "last_cycle_at": "2026-07-15T13:58:30+08:00",
     "last_full_scan_at": "2026-07-15T13:58:30+08:00",
-    "last_market_state": "震荡",
+    "last_market_state": "强",
     "last_open_refresh_at": "2026-07-15T07:25:52+08:00",
     "model_name": "四模型并行扫描",
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-30T10:57:30+08:00",
+    "last_scan_at": "2026-12-30T18:11:36+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 5,
     "last_okx_discovery_symbols": [
-      "HOMEUSDT",
-      "MMTUSDT",
-      "YBUSDT",
+      "BEATUSDT",
       "STRKUSDT",
-      "BOMEUSDT",
-      "RECALLUSDT",
-      "WIFUSDT",
-      "KGENUSDT"
+      "MAGICUSDT",
+      "BANDUSDT",
+      "ACUUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "HOMEUSDT",
-        "actual_symbol": "HOMEUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 17.640491254186816,
-        "volume_ccy": 18815485600.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "MMTUSDT",
-        "actual_symbol": "MMTUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 9.47595118449389,
-        "volume_ccy": 99558870.0,
-        "trend_score": 7
-      },
-      {
-        "symbol": "YBUSDT",
-        "actual_symbol": "YBUSDT",
+        "symbol": "BEATUSDT",
+        "actual_symbol": "BEATUSDT",
         "side": "long",
         "side_score": 6,
-        "change_pct": 23.06916717080056,
-        "volume_ccy": 53325538.0,
+        "change_pct": 13.529545973077795,
+        "volume_ccy": 110308144.0,
         "trend_score": 6
       },
       {
         "symbol": "STRKUSDT",
         "actual_symbol": "STRKUSDT",
         "side": "long",
-        "side_score": 6,
-        "change_pct": 14.57614812125612,
-        "volume_ccy": 3674769442.0,
-        "trend_score": 6
-      },
-      {
-        "symbol": "BOMEUSDT",
-        "actual_symbol": "BOMEUSDT",
-        "side": "long",
         "side_score": 5,
-        "change_pct": 9.062272837412161,
-        "volume_ccy": 8141180000.0,
+        "change_pct": 18.23529411764707,
+        "volume_ccy": 4683162554.0,
         "trend_score": 5
       },
       {
-        "symbol": "RECALLUSDT",
-        "actual_symbol": "RECALLUSDT",
+        "symbol": "MAGICUSDT",
+        "actual_symbol": "MAGICUSDT",
         "side": "long",
         "side_score": 5,
-        "change_pct": 6.6878980891719895,
-        "volume_ccy": 18694930.0,
+        "change_pct": 13.980028530670477,
+        "volume_ccy": 46849058.0,
         "trend_score": 5
       },
       {
-        "symbol": "WIFUSDT",
-        "actual_symbol": "WIFUSDT",
+        "symbol": "BANDUSDT",
+        "actual_symbol": "BANDUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 10.892710892710888,
+        "volume_ccy": 7585413.0,
+        "trend_score": 5
+      },
+      {
+        "symbol": "ACUUSDT",
+        "actual_symbol": "ACUUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 6.82656826568266,
-        "volume_ccy": 66339557.0,
+        "change_pct": 24.177718832891262,
+        "volume_ccy": 40744190.0,
         "trend_score": 4
-      },
-      {
-        "symbol": "KGENUSDT",
-        "actual_symbol": "KGENUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 9.789601808381157,
-        "volume_ccy": 8285880.0,
-        "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-30T10:57:30+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-30T18:11:36+08:00",
+    "alt_watchlist_count": 5,
     "alt_watchlist_symbols": [
-      "HOMEUSDT",
-      "MMTUSDT",
-      "YBUSDT",
+      "BEATUSDT",
       "STRKUSDT",
-      "BOMEUSDT",
-      "RECALLUSDT",
-      "WIFUSDT",
-      "KGENUSDT"
+      "MAGICUSDT",
+      "BANDUSDT",
+      "ACUUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "HOMEUSDT",
-      "MMTUSDT",
-      "YBUSDT",
+      "BEATUSDT",
       "STRKUSDT",
-      "BOMEUSDT",
-      "RECALLUSDT",
-      "WIFUSDT",
-      "KGENUSDT"
+      "MAGICUSDT",
+      "BANDUSDT",
+      "ACUUSDT"
     ]
   },
   "signals": {
