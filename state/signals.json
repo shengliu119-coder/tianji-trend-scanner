@@ -8,116 +8,80 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2026-12-31T11:26:45+08:00",
+    "last_scan_at": "2026-12-31T19:27:17+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 8,
+    "last_okx_discovery_count": 5,
     "last_okx_discovery_symbols": [
-      "CNPYUSDT",
+      "KMNOUSDT",
       "LITUSDT",
-      "MUBARAKUSDT",
-      "PROVEUSDT",
-      "STRKUSDT",
-      "BIOUSDT",
-      "ZAMAUSDT",
-      "NEARUSDT"
+      "TRIAUSDT",
+      "KGENUSDT",
+      "AEROUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "CNPYUSDT",
-        "actual_symbol": "CNPYUSDT",
+        "symbol": "KMNOUSDT",
+        "actual_symbol": "KMNOUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 40.106951871657756,
-        "volume_ccy": 109712620.0,
-        "trend_score": 5
+        "side_score": 6,
+        "change_pct": 9.328151027207092,
+        "volume_ccy": 153064100.0,
+        "trend_score": 6
       },
       {
         "symbol": "LITUSDT",
         "actual_symbol": "LITUSDT",
         "side": "long",
-        "side_score": 4,
-        "change_pct": 17.557783347257047,
-        "volume_ccy": 15286721.0,
-        "trend_score": 4
+        "side_score": 5,
+        "change_pct": 17.01524760491161,
+        "volume_ccy": 14273481.0,
+        "trend_score": 5
       },
       {
-        "symbol": "MUBARAKUSDT",
-        "actual_symbol": "MUBARAKUSDT",
-        "side": "long",
-        "side_score": 4,
-        "change_pct": 14.01307508019653,
-        "volume_ccy": 65039800.0,
-        "trend_score": 4
-      },
-      {
-        "symbol": "PROVEUSDT",
-        "actual_symbol": "PROVEUSDT",
+        "symbol": "TRIAUSDT",
+        "actual_symbol": "TRIAUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 30.931216931216937,
-        "volume_ccy": 139897885.0,
+        "change_pct": 26.149684400360695,
+        "volume_ccy": 1315428000.0,
         "trend_score": 3
       },
       {
-        "symbol": "STRKUSDT",
-        "actual_symbol": "STRKUSDT",
+        "symbol": "KGENUSDT",
+        "actual_symbol": "KGENUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 29.10635619886719,
-        "volume_ccy": 7063908870.0,
+        "change_pct": 19.205580865603647,
+        "volume_ccy": 95612960.0,
         "trend_score": 3
       },
       {
-        "symbol": "BIOUSDT",
-        "actual_symbol": "BIOUSDT",
+        "symbol": "AEROUSDT",
+        "actual_symbol": "AEROUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 19.918699186991862,
-        "volume_ccy": 434460642.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "ZAMAUSDT",
-        "actual_symbol": "ZAMAUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 17.933417085427134,
-        "volume_ccy": 791645440.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "NEARUSDT",
-        "actual_symbol": "NEARUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 16.931216931216948,
-        "volume_ccy": 55953668.0,
+        "change_pct": 13.630700224271125,
+        "volume_ccy": 9546530.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2026-12-31T11:26:45+08:00",
-    "alt_watchlist_count": 8,
+    "alt_watchlist_at": "2026-12-31T19:27:17+08:00",
+    "alt_watchlist_count": 5,
     "alt_watchlist_symbols": [
-      "CNPYUSDT",
+      "KMNOUSDT",
       "LITUSDT",
-      "MUBARAKUSDT",
-      "PROVEUSDT",
-      "STRKUSDT",
-      "BIOUSDT",
-      "ZAMAUSDT",
-      "NEARUSDT"
+      "TRIAUSDT",
+      "KGENUSDT",
+      "AEROUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "CNPYUSDT",
+      "KMNOUSDT",
       "LITUSDT",
-      "MUBARAKUSDT",
-      "PROVEUSDT",
-      "STRKUSDT",
-      "BIOUSDT",
-      "ZAMAUSDT",
-      "NEARUSDT"
+      "TRIAUSDT",
+      "KGENUSDT",
+      "AEROUSDT"
     ]
   },
   "signals": {
