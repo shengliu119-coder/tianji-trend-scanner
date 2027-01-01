@@ -8,104 +8,80 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2027-01-01T08:02:30+08:00",
+    "last_scan_at": "2027-01-01T12:59:31+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 7,
+    "last_okx_discovery_count": 5,
     "last_okx_discovery_symbols": [
-      "ARXUSDT",
-      "GRVTUSDT",
-      "XDPUSDT",
-      "KMNOUSDT",
       "TRUTHUSDT",
-      "CCUSDT",
-      "OFCUSDT"
+      "ACUUSDT",
+      "XDPUSDT",
+      "BICOUSDT",
+      "GRVTUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "ARXUSDT",
-        "actual_symbol": "ARXUSDT",
-        "side": "long",
-        "side_score": 7,
-        "change_pct": 6.632653061224482,
-        "volume_ccy": 7229480.0,
-        "trend_score": 7
+        "symbol": "TRUTHUSDT",
+        "actual_symbol": "TRUTHUSDT",
+        "side": "short",
+        "side_score": 6,
+        "change_pct": 5.953427065026371,
+        "volume_ccy": 162700000.0,
+        "trend_score": 6
       },
       {
-        "symbol": "GRVTUSDT",
-        "actual_symbol": "GRVTUSDT",
+        "symbol": "ACUUSDT",
+        "actual_symbol": "ACUUSDT",
         "side": "long",
         "side_score": 6,
-        "change_pct": 9.52884693628448,
-        "volume_ccy": 12110000.0,
+        "change_pct": 4.149105553994558,
+        "volume_ccy": 113476540.0,
         "trend_score": 6
       },
       {
         "symbol": "XDPUSDT",
         "actual_symbol": "XDPUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 5.443326853182322,
-        "volume_ccy": 55097600.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "KMNOUSDT",
-        "actual_symbol": "KMNOUSDT",
-        "side": "long",
         "side_score": 4,
-        "change_pct": 9.994447529150468,
-        "volume_ccy": 182772000.0,
+        "change_pct": 4.101967948185665,
+        "volume_ccy": 60195400.0,
         "trend_score": 4
       },
       {
-        "symbol": "TRUTHUSDT",
-        "actual_symbol": "TRUTHUSDT",
-        "side": "short",
+        "symbol": "BICOUSDT",
+        "actual_symbol": "BICOUSDT",
+        "side": "long",
         "side_score": 3,
-        "change_pct": 11.720581340834517,
-        "volume_ccy": 216794500.0,
+        "change_pct": 5.628082390484484,
+        "volume_ccy": 314865690.0,
         "trend_score": 3
       },
       {
-        "symbol": "CCUSDT",
-        "actual_symbol": "CCUSDT",
+        "symbol": "GRVTUSDT",
+        "actual_symbol": "GRVTUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 9.98049081014477,
-        "volume_ccy": 69924330.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "OFCUSDT",
-        "actual_symbol": "OFCUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 5.536332179930802,
-        "volume_ccy": 229294000.0,
+        "change_pct": 4.136690647482028,
+        "volume_ccy": 13402570.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2027-01-01T08:02:30+08:00",
-    "alt_watchlist_count": 7,
+    "alt_watchlist_at": "2027-01-01T12:59:31+08:00",
+    "alt_watchlist_count": 5,
     "alt_watchlist_symbols": [
-      "ARXUSDT",
-      "GRVTUSDT",
-      "XDPUSDT",
-      "KMNOUSDT",
       "TRUTHUSDT",
-      "CCUSDT",
-      "OFCUSDT"
+      "ACUUSDT",
+      "XDPUSDT",
+      "BICOUSDT",
+      "GRVTUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "ARXUSDT",
-      "GRVTUSDT",
-      "XDPUSDT",
-      "KMNOUSDT",
       "TRUTHUSDT",
-      "CCUSDT",
-      "OFCUSDT"
+      "ACUUSDT",
+      "XDPUSDT",
+      "BICOUSDT",
+      "GRVTUSDT"
     ]
   },
   "signals": {
