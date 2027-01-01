@@ -8,56 +8,104 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2027-01-01T03:00:51+08:00",
+    "last_scan_at": "2027-01-01T08:02:30+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 3,
+    "last_okx_discovery_count": 7,
     "last_okx_discovery_symbols": [
+      "ARXUSDT",
+      "GRVTUSDT",
+      "XDPUSDT",
       "KMNOUSDT",
-      "TURBOUSDT",
-      "SOXSUSDT"
+      "TRUTHUSDT",
+      "CCUSDT",
+      "OFCUSDT"
     ],
     "alt_watchlist": [
+      {
+        "symbol": "ARXUSDT",
+        "actual_symbol": "ARXUSDT",
+        "side": "long",
+        "side_score": 7,
+        "change_pct": 6.632653061224482,
+        "volume_ccy": 7229480.0,
+        "trend_score": 7
+      },
+      {
+        "symbol": "GRVTUSDT",
+        "actual_symbol": "GRVTUSDT",
+        "side": "long",
+        "side_score": 6,
+        "change_pct": 9.52884693628448,
+        "volume_ccy": 12110000.0,
+        "trend_score": 6
+      },
+      {
+        "symbol": "XDPUSDT",
+        "actual_symbol": "XDPUSDT",
+        "side": "long",
+        "side_score": 5,
+        "change_pct": 5.443326853182322,
+        "volume_ccy": 55097600.0,
+        "trend_score": 5
+      },
       {
         "symbol": "KMNOUSDT",
         "actual_symbol": "KMNOUSDT",
         "side": "long",
         "side_score": 4,
-        "change_pct": 10.446927374301678,
-        "volume_ccy": 177630300.0,
+        "change_pct": 9.994447529150468,
+        "volume_ccy": 182772000.0,
         "trend_score": 4
       },
       {
-        "symbol": "TURBOUSDT",
-        "actual_symbol": "TURBOUSDT",
-        "side": "long",
+        "symbol": "TRUTHUSDT",
+        "actual_symbol": "TRUTHUSDT",
+        "side": "short",
         "side_score": 3,
-        "change_pct": 26.536185707783332,
-        "volume_ccy": 53893223000.0,
+        "change_pct": 11.720581340834517,
+        "volume_ccy": 216794500.0,
         "trend_score": 3
       },
       {
-        "symbol": "SOXSUSDT",
-        "actual_symbol": "SOXSUSDT",
+        "symbol": "CCUSDT",
+        "actual_symbol": "CCUSDT",
         "side": "long",
         "side_score": 3,
-        "change_pct": 6.669997501873599,
-        "volume_ccy": 1354868.6,
+        "change_pct": 9.98049081014477,
+        "volume_ccy": 69924330.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "OFCUSDT",
+        "actual_symbol": "OFCUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 5.536332179930802,
+        "volume_ccy": 229294000.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2027-01-01T03:00:51+08:00",
-    "alt_watchlist_count": 3,
+    "alt_watchlist_at": "2027-01-01T08:02:30+08:00",
+    "alt_watchlist_count": 7,
     "alt_watchlist_symbols": [
+      "ARXUSDT",
+      "GRVTUSDT",
+      "XDPUSDT",
       "KMNOUSDT",
-      "TURBOUSDT",
-      "SOXSUSDT"
+      "TRUTHUSDT",
+      "CCUSDT",
+      "OFCUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
+      "ARXUSDT",
+      "GRVTUSDT",
+      "XDPUSDT",
       "KMNOUSDT",
-      "TURBOUSDT",
-      "SOXSUSDT"
+      "TRUTHUSDT",
+      "CCUSDT",
+      "OFCUSDT"
     ]
   },
   "signals": {
