@@ -8,80 +8,68 @@
     "scan_mode": "full",
     "schema": 2,
     "updated_at": "2026-07-15T13:58:30+08:00",
-    "last_scan_at": "2027-01-02T09:50:43+08:00",
+    "last_scan_at": "2027-01-02T16:42:47+08:00",
     "last_candidates": 0,
-    "last_okx_discovery_count": 5,
+    "last_okx_discovery_count": 4,
     "last_okx_discovery_symbols": [
-      "JELLYJELLYUSDT",
-      "CASHCATUSDT",
-      "TURBOUSDT",
-      "CLUSDT",
-      "BZUSDT"
+      "SOXSUSDT",
+      "FOGOUSDT",
+      "GRASSUSDT",
+      "NESUSDT"
     ],
     "alt_watchlist": [
       {
-        "symbol": "JELLYJELLYUSDT",
-        "actual_symbol": "JELLYJELLYUSDT",
+        "symbol": "SOXSUSDT",
+        "actual_symbol": "SOXSUSDT",
         "side": "long",
-        "side_score": 5,
-        "change_pct": 12.889561270801813,
-        "volume_ccy": 133106500.0,
-        "trend_score": 5
+        "side_score": 3,
+        "change_pct": 8.111351091912637,
+        "volume_ccy": 364750.4,
+        "trend_score": 3
       },
       {
-        "symbol": "CASHCATUSDT",
-        "actual_symbol": "CASHCATUSDT",
+        "symbol": "FOGOUSDT",
+        "actual_symbol": "FOGOUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 7.042253521126761,
+        "volume_ccy": 1193981060.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "GRASSUSDT",
+        "actual_symbol": "GRASSUSDT",
+        "side": "long",
+        "side_score": 3,
+        "change_pct": 4.8099762470308765,
+        "volume_ccy": 9652125.0,
+        "trend_score": 3
+      },
+      {
+        "symbol": "NESUSDT",
+        "actual_symbol": "NESUSDT",
         "side": "short",
-        "side_score": 5,
-        "change_pct": 4.589800443458969,
-        "volume_ccy": 153582690.0,
-        "trend_score": 5
-      },
-      {
-        "symbol": "TURBOUSDT",
-        "actual_symbol": "TURBOUSDT",
-        "side": "long",
         "side_score": 3,
-        "change_pct": 16.95181907571289,
-        "volume_ccy": 48509900000.0,
-        "trend_score": 3
-      },
-      {
-        "symbol": "CLUSDT",
-        "actual_symbol": "CLUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 7.243510506798516,
-        "volume_ccy": 1240412.2,
-        "trend_score": 3
-      },
-      {
-        "symbol": "BZUSDT",
-        "actual_symbol": "BZUSDT",
-        "side": "long",
-        "side_score": 3,
-        "change_pct": 5.140135150105241,
-        "volume_ccy": 391920.39,
+        "change_pct": 4.11247803163445,
+        "volume_ccy": 34300330.0,
         "trend_score": 3
       }
     ],
-    "alt_watchlist_at": "2027-01-02T09:50:43+08:00",
-    "alt_watchlist_count": 5,
+    "alt_watchlist_at": "2027-01-02T16:42:47+08:00",
+    "alt_watchlist_count": 4,
     "alt_watchlist_symbols": [
-      "JELLYJELLYUSDT",
-      "CASHCATUSDT",
-      "TURBOUSDT",
-      "CLUSDT",
-      "BZUSDT"
+      "SOXSUSDT",
+      "FOGOUSDT",
+      "GRASSUSDT",
+      "NESUSDT"
     ],
     "active_scan_symbols": [
       "BTCUSDT",
       "ETHUSDT",
-      "JELLYJELLYUSDT",
-      "CASHCATUSDT",
-      "TURBOUSDT",
-      "CLUSDT",
-      "BZUSDT"
+      "SOXSUSDT",
+      "FOGOUSDT",
+      "GRASSUSDT",
+      "NESUSDT"
     ]
   },
   "signals": {
